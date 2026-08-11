@@ -1,0 +1,12 @@
+[
+  { "id": "dhanmondi", "name": "Dhanmondi", "slug": "dhanmondi" },
+  { "id": "gulshan", "name": "Gulshan", "slug": "gulshan" },
+  { "id": "banani", "name": "Banani", "slug": "banani" },
+  { "id": "uttara", "name": "Uttara", "slug": "uttara" },
+  { "id": "mirpur", "name": "Mirpur", "slug": "mirpur" },
+  { "id": "bashundhara", "name": "Bashundhara", "slug": "bashundhara" },
+  { "id": "mohammadpur", "name": "Mohammadpur", "slug": "mohammadpur" },
+  { "id": "baridhara", "name": "Baridhara", "slug": "baridhara" },
+  { "id": "bailey-road", "name": "Bailey Road / Ramna", "slug": "bailey-road" },
+  { "id": "wari", "name": "Wari", "slug": "wari" }
+]

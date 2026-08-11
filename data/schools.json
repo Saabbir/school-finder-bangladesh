@@ -1,0 +1,81 @@
+[
+  {
+    "id": "scholastica-uttara",
+    "name": "Scholastica",
+    "slug": "scholastica-uttara",
+    "logo": null,
+    "area_id": "uttara",
+    "address": "Plot 2, Road 8 & 9, Sector 1, Uttara Model Town, Dhaka 1230",
+    "google_maps_url": null,
+    "website": "https://scholasticabd.com",
+    "facebook": "https://www.facebook.com/scholastica.school.bangladesh/",
+    "phone": "+880 2 41091391",
+    "email": "info@scholasticabd.com",
+    "medium_id": "english-medium",
+    "curriculum_ids": ["cambridge"],
+    "school_type": "private",
+    "classes": { "from": null, "to": null },
+    "facilities": [],
+    "has_playground": null,
+    "photos": [],
+    "description": "Scholastica is a private English-medium school with multiple campuses across Dhaka (Uttara, Mirpur, Dhanmondi, Banani, Gulshan), and is an associate school of Cambridge International Education.",
+    "source": [
+      "https://scholasticabd.com/contact/contact.php",
+      "https://www.facebook.com/scholastica.school.bangladesh/"
+    ],
+    "verified_date": "2026-08-11"
+  },
+  {
+    "id": "sunnydale-dhanmondi",
+    "name": "Sunnydale",
+    "slug": "sunnydale-dhanmondi",
+    "logo": null,
+    "area_id": "dhanmondi",
+    "address": "House 66, Road 11/A, Dhanmondi R/A, Dhaka 1209",
+    "google_maps_url": null,
+    "website": "https://www.sunnydale.edu.bd",
+    "facebook": "https://www.facebook.com/sunnydale1985/",
+    "phone": null,
+    "email": null,
+    "medium_id": "english-medium",
+    "curriculum_ids": ["cambridge"],
+    "school_type": "private",
+    "classes": { "from": "Playgroup", "to": "A-Level" },
+    "facilities": [],
+    "has_playground": null,
+    "photos": [],
+    "description": "Sunnydale is a private school in Dhanmondi, Dhaka, founded in 1985, offering classes from Playgroup to A-Level. It has followed the Cambridge Assessment International Education (CAIE) curriculum since 2010, having previously used the Edexcel board.",
+    "source": [
+      "https://www.sunnydale.edu.bd",
+      "https://www.facebook.com/sunnydale1985/"
+    ],
+    "verified_date": "2026-08-11"
+  },
+  {
+    "id": "viqarunnisa-noon-school-college",
+    "name": "Viqarunnisa Noon School and College",
+    "slug": "viqarunnisa-noon-school-college",
+    "logo": null,
+    "area_id": "bailey-road",
+    "address": "1/A, New Bailey Road, Dhaka 1000",
+    "google_maps_url": null,
+    "website": "https://www.vnsc.edu.bd",
+    "facebook": "https://www.facebook.com/VIQIS/",
+    "phone": null,
+    "email": null,
+    "medium_id": "bangla-medium",
+    "curriculum_ids": ["national"],
+    "school_type": "private",
+    "classes": { "from": "Class 1", "to": "HSC" },
+    "facilities": [],
+    "has_playground": null,
+    "photos": [],
+    "description": "Viqarunnisa Noon School and College is a girls' institution founded in 1952, with campuses at Bailey Road, Dhanmondi, Azimpur, and Bashundhara. It offers Bengali-medium and English-version tracks across humanities, science, and business studies, and is one of the largest schools in Bangladesh with around 25,000 students.",
+    "source": [
+      "https://en.wikipedia.org/wiki/Viqarunnisa_Noon_School_and_College",
+      "https://www.vnsc.edu.bd",
+      "https://www.facebook.com/VIQIS/"
+    ],
+    "verified_date": "2026-08-11"
+  }
+]

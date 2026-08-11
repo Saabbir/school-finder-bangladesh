@@ -1,0 +1,7 @@
+[
+  { "id": "cambridge", "name": "Cambridge (IGCSE / A-Level)" },
+  { "id": "edexcel", "name": "Edexcel" },
+  { "id": "national", "name": "National Curriculum (Bangla)" },
+  { "id": "ib", "name": "International Baccalaureate" },
+  { "id": "dakhil", "name": "Dakhil (Madrasah)" }
+]
