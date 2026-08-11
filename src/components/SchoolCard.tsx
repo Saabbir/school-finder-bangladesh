@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { School } from "@/types/school";
 import { getAreaById, getCurriculumById, getMediumById } from "@/lib/data";
+import { getGoogleMapsUrl } from "@/lib/filters";
 import { Badge } from "./ui/Badge";
 
 export function SchoolCard({ school }: { school: School }) {
@@ -31,6 +32,14 @@ export function SchoolCard({ school }: { school: School }) {
         <Link href={`/schools/${school.slug}`} className="font-medium hover:underline">
           View details
         </Link>
+        <a
+          href={getGoogleMapsUrl(school)}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-black/60 hover:underline dark:text-white/60"
+        >
+          Map
+        </a>
         {school.website && (
           <a
             href={school.website}
