@@ -8,5 +8,21 @@
   { "id": "mohammadpur", "name": "Mohammadpur", "slug": "mohammadpur" },
   { "id": "baridhara", "name": "Baridhara", "slug": "baridhara" },
   { "id": "bailey-road", "name": "Bailey Road / Ramna", "slug": "bailey-road" },
-  { "id": "wari", "name": "Wari", "slug": "wari" }
+  { "id": "wari", "name": "Wari", "slug": "wari" },
+  { "id": "old-dhaka", "name": "Old Dhaka", "slug": "old-dhaka" },
+  { "id": "motijheel", "name": "Motijheel", "slug": "motijheel" },
+  { "id": "new-market", "name": "New Market", "slug": "new-market" },
+  { "id": "peelkhana", "name": "Peelkhana", "slug": "peelkhana" },
+  { "id": "cantonment", "name": "Dhaka Cantonment", "slug": "cantonment" },
+  { "id": "azimpur", "name": "Azimpur", "slug": "azimpur" },
+  { "id": "chawkbazar", "name": "Chawkbazar", "slug": "chawkbazar" },
+  { "id": "jatrabari", "name": "Jatrabari", "slug": "jatrabari" },
+  { "id": "demra", "name": "Demra", "slug": "demra" },
+  { "id": "badda", "name": "Badda", "slug": "badda" },
+  { "id": "mohakhali", "name": "Mohakhali", "slug": "mohakhali" },
+  { "id": "shyampur", "name": "Shyampur", "slug": "shyampur" },
+  { "id": "khilkhet", "name": "Khilkhet", "slug": "khilkhet" },
+  { "id": "dhaka-university", "name": "Dhaka University Area", "slug": "dhaka-university" },
+  { "id": "tejgaon", "name": "Tejgaon", "slug": "tejgaon" },
+  { "id": "moghbazar", "name": "Moghbazar", "slug": "moghbazar" }
 ]

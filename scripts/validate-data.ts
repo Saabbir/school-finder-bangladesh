@@ -32,7 +32,9 @@ for (const school of schools) {
   if (school.slug) slugs.add(school.slug);
 
   if (!areaIds.has(school.area_id)) errors.push(`${label}: unknown area_id "${school.area_id}"`);
-  if (!mediumIds.has(school.medium_id)) errors.push(`${label}: unknown medium_id "${school.medium_id}"`);
+  if (school.medium_id !== null && !mediumIds.has(school.medium_id)) {
+    errors.push(`${label}: unknown medium_id "${school.medium_id}"`);
+  }
   for (const cId of school.curriculum_ids ?? []) {
     if (!curriculumIds.has(cId)) errors.push(`${label}: unknown curriculum_id "${cId}"`);
   }

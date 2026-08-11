@@ -45,6 +45,6 @@ export function getMediums(): Medium[] {
   return mediums;
 }
 
-export function getMediumById(id: string): Medium | undefined {
+export function getMediumById(id: string | null): Medium | undefined {
   return mediums.find((medium) => medium.id === id);
 }

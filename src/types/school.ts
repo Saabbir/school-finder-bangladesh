@@ -28,7 +28,7 @@ export interface School {
   facebook: string | null;
   phone: string | null;
   email: string | null;
-  medium_id: string;
+  medium_id: string | null;
   curriculum_ids: string[];
   school_type: SchoolType | null;
   classes: { from: string | null; to: string | null };
