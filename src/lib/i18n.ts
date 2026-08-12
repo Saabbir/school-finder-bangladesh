@@ -13,6 +13,10 @@ export interface Dictionary {
     schools: string;
     guides: string;
   };
+  theme: {
+    switchToLight: string;
+    switchToDark: string;
+  };
   footer: {
     disclaimer: string;
   };
@@ -90,6 +94,10 @@ export const dictionaries: Record<Locale, Dictionary> = {
       schools: "Browse Schools",
       guides: "Guides",
     },
+    theme: {
+      switchToLight: "Switch to light mode",
+      switchToDark: "Switch to dark mode",
+    },
     footer: {
       disclaimer:
         "School Finder Bangladesh is an independent, unofficial directory. Information is collected from official school websites, Facebook pages, and public sources — always confirm details with the school directly before making a decision.",
@@ -166,6 +174,10 @@ export const dictionaries: Record<Locale, Dictionary> = {
     nav: {
       schools: "স্কুল খুঁজুন",
       guides: "গাইড",
+    },
+    theme: {
+      switchToLight: "লাইট মোডে যান",
+      switchToDark: "ডার্ক মোডে যান",
     },
     footer: {
       disclaimer:

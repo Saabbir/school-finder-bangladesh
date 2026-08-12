@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getDictionary, locales, type Locale } from "@/lib/i18n";
 import { LanguageSwitcher } from "./LanguageSwitcher";
+import { ThemeToggle } from "./ThemeToggle";
 
 export function Header({ locale }: { locale: Locale }) {
   const dict = getDictionary(locale);
@@ -19,6 +20,10 @@ export function Header({ locale }: { locale: Locale }) {
             {dict.nav.guides}
           </Link>
           <LanguageSwitcher locale={locale} locales={locales} />
+          <ThemeToggle
+            switchToLightLabel={dict.theme.switchToLight}
+            switchToDarkLabel={dict.theme.switchToDark}
+          />
         </nav>
       </div>
     </header>
