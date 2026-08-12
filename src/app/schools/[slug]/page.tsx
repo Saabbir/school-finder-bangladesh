@@ -142,6 +142,67 @@ export default async function SchoolDetailPage({
         )}
       </div>
 
+      {school.admission &&
+        (school.admission.process ||
+          school.admission.start_month ||
+          school.admission.age_or_class_requirement ||
+          school.admission.admission_fee ||
+          school.admission.tuition_fee ||
+          school.admission.other_fees) && (
+          <section className="mt-8 rounded-lg border border-black/10 p-5 dark:border-white/10">
+            <h2 className="text-sm font-semibold text-black/60 dark:text-white/60">Admission</h2>
+            <dl className="mt-3 space-y-3 text-sm">
+              {school.admission.process && (
+                <div>
+                  <dt className="font-medium">How to apply</dt>
+                  <dd className="mt-0.5 text-black/70 dark:text-white/70">
+                    {school.admission.process}
+                  </dd>
+                </div>
+              )}
+              {school.admission.start_month && (
+                <div>
+                  <dt className="font-medium">Admission season</dt>
+                  <dd className="mt-0.5 text-black/70 dark:text-white/70">
+                    {school.admission.start_month}
+                  </dd>
+                </div>
+              )}
+              {school.admission.age_or_class_requirement && (
+                <div>
+                  <dt className="font-medium">Age / class requirement</dt>
+                  <dd className="mt-0.5 text-black/70 dark:text-white/70">
+                    {school.admission.age_or_class_requirement}
+                  </dd>
+                </div>
+              )}
+              {(school.admission.admission_fee ||
+                school.admission.tuition_fee ||
+                school.admission.other_fees) && (
+                <div>
+                  <dt className="font-medium">Fees</dt>
+                  <dd className="mt-0.5 space-y-0.5 text-black/70 dark:text-white/70">
+                    {school.admission.admission_fee && (
+                      <p>Admission fee: {school.admission.admission_fee}</p>
+                    )}
+                    {school.admission.tuition_fee && (
+                      <p>Tuition fee: {school.admission.tuition_fee}</p>
+                    )}
+                    {school.admission.other_fees && (
+                      <p>Other fees: {school.admission.other_fees}</p>
+                    )}
+                  </dd>
+                </div>
+              )}
+            </dl>
+            {school.admission.source.length > 0 && (
+              <p className="mt-3 text-xs text-black/40 dark:text-white/40">
+                Admission info verified from: {school.admission.source.join(", ")}
+              </p>
+            )}
+          </section>
+        )}
+
       <div className="mt-10 border-t border-black/10 pt-4 text-xs text-black/40 dark:border-white/10 dark:text-white/40">
         <p>Verified {school.verified_date}. Sources:</p>
         <ul className="mt-1 list-inside list-disc">

@@ -16,6 +16,16 @@ export interface Medium {
   name: string;
 }
 
+export interface Admission {
+  process: string | null;
+  start_month: string | null;
+  age_or_class_requirement: string | null;
+  admission_fee: string | null;
+  tuition_fee: string | null;
+  other_fees: string | null;
+  source: string[];
+}
+
 export interface School {
   id: string;
   name: string;
@@ -36,6 +46,7 @@ export interface School {
   has_playground: boolean | null;
   photos: string[];
   description: string | null;
+  admission: Admission | null;
   source: string[];
   verified_date: string;
 }

@@ -12,13 +12,31 @@
     "phone": "+880 2 41091391",
     "email": "info@scholasticabd.com",
     "medium_id": "english-medium",
-    "curriculum_ids": ["cambridge"],
+    "curriculum_ids": [
+      "cambridge"
+    ],
     "school_type": "private",
-    "classes": { "from": null, "to": null },
+    "classes": {
+      "from": null,
+      "to": null
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Scholastica is a private English-medium school with multiple campuses across Dhaka (Uttara, Mirpur, Dhanmondi, Banani, Gulshan), and is an associate school of Cambridge International Education.",
+    "admission": {
+      "process": "Application form available online (school will email one if unavailable). Playgroup applicants have an interview; Nursery through Class IX take written entrance exams in English, Mathematics, and Bangla (Bangla waived for foreign nationals or students educated abroad); A' Level applicants must have completed O' Level in their chosen subjects with at least Grade C, and Grade B or above in English Language. Interviews are conducted by a senior management panel; no donations accepted, only published fees; no external agents involved.",
+      "start_month": "Playgroup: interviews start in September (apply once child is 2.5+ years as seats fill quickly). Nursery through Class IX: forms collected from January for the session starting in July, with entrance assessments in spring. A' Level: applications open in June.",
+      "age_or_class_requirement": "Playgroup: minimum age 3 (families advised to apply once child is 2+, ideally by 2.5+). A' Level: must have completed O' Level in chosen subjects with at least Grade C, and Grade B or above specifically in English Language.",
+      "admission_fee": null,
+      "tuition_fee": "School charges a single annual tuition fee with no separate additional yearly charge; exact amount not published on site.",
+      "other_fees": "A non-refundable admission fee and a separate refundable security deposit are charged at enrollment (amounts not published on site). Stationery and textbooks optionally available for an additional fee that varies by class.",
+      "source": [
+        "https://scholasticabd.com/admission/admission-policy.php",
+        "https://scholasticabd.com/admission/how-to-apply.php",
+        "https://scholasticabd.com/admission/fees.php"
+      ]
+    },
     "source": [
       "https://scholasticabd.com/contact/contact.php",
       "https://www.facebook.com/scholastica.school.bangladesh/"
@@ -38,13 +56,19 @@
     "phone": null,
     "email": null,
     "medium_id": "english-medium",
-    "curriculum_ids": ["cambridge"],
+    "curriculum_ids": [
+      "cambridge"
+    ],
     "school_type": "private",
-    "classes": { "from": "Playgroup", "to": "A-Level" },
+    "classes": {
+      "from": "Playgroup",
+      "to": "A-Level"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Sunnydale is a private school in Dhanmondi, Dhaka, founded in 1985, offering classes from Playgroup to A-Level. It has followed the Cambridge Assessment International Education (CAIE) curriculum since 2010, having previously used the Edexcel board.",
+    "admission": null,
     "source": [
       "https://www.sunnydale.edu.bd",
       "https://www.facebook.com/sunnydale1985/"
@@ -64,13 +88,19 @@
     "phone": null,
     "email": null,
     "medium_id": "bangla-medium",
-    "curriculum_ids": ["national"],
+    "curriculum_ids": [
+      "national"
+    ],
     "school_type": "private",
-    "classes": { "from": "Class 1", "to": "HSC" },
+    "classes": {
+      "from": "Class 1",
+      "to": "HSC"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Viqarunnisa Noon School and College is a girls' institution founded in 1952, with campuses at Bailey Road, Dhanmondi, Azimpur, and Bashundhara. It offers Bengali-medium and English-version tracks across humanities, science, and business studies, and is one of the largest schools in Bangladesh with around 25,000 students.",
+    "admission": null,
     "source": [
       "https://en.wikipedia.org/wiki/Viqarunnisa_Noon_School_and_College",
       "https://www.vnsc.edu.bd",
@@ -91,13 +121,29 @@
     "phone": null,
     "email": null,
     "medium_id": "bangla-medium",
-    "curriculum_ids": ["national"],
+    "curriculum_ids": [
+      "national"
+    ],
     "school_type": "government",
-    "classes": { "from": null, "to": null },
+    "classes": {
+      "from": null,
+      "to": null
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Dhaka Collegiate School is a government boys' school in Sadarghat, Old Dhaka, founded in 1835 as Dhaka English Seminary, making it one of the oldest schools in Bangladesh. It follows the Bangla-medium national curriculum under Dhaka Education Board.",
+    "admission": {
+      "process": "Not confirmed from an official source for this specific school. General inference only: Dhaka Collegiate School is a Dhaka government secondary school and such schools are required to admit via the centralized DSHE online lottery portal (gsa.teletalk.com.bd) - no admission test, digital lottery selection, up to 5 school choices. This is NOT confirmed as specific to this school.",
+      "start_month": null,
+      "age_or_class_requirement": null,
+      "admission_fee": null,
+      "tuition_fee": null,
+      "other_fees": null,
+      "source": [
+        "https://gsa.teletalk.com.bd/"
+      ]
+    },
     "source": [
       "https://en.wikipedia.org/wiki/Dhaka_Collegiate_School",
       "https://deb108124.dhakaeducationboard.gov.bd/",
@@ -118,13 +164,34 @@
     "phone": null,
     "email": null,
     "medium_id": "bangla-medium",
-    "curriculum_ids": ["national"],
+    "curriculum_ids": [
+      "national"
+    ],
     "school_type": "government",
-    "classes": { "from": "1", "to": "12" },
-    "facilities": ["Playground", "Library", "Transport"],
+    "classes": {
+      "from": "1",
+      "to": "12"
+    },
+    "facilities": [
+      "Playground",
+      "Library",
+      "Transport"
+    ],
     "has_playground": true,
     "photos": [],
     "description": "Motijheel Government Boys' High School and College is a government school founded in 1957 by then Prime Minister Huseyn Shaheed Suhrawardy, located on a 7.5-acre campus in Motijheel with Science and Commerce faculties and higher secondary classes added in 2008.",
+    "admission": {
+      "process": "Fully online via the centralized gsa.teletalk.com.bd (DSHE) system: application form fill-up and submission, fee payment (2 SMS from a Teletalk pre-paid number), and result are all handled online; the school does not distribute physical forms. Applicants may select up to 5 schools in order of preference; selection is via digital lottery/quota, no admission test.",
+      "start_month": "Late October to mid-November (per the 2024 academic-year notice: online application and fee submission opened 24/10/2023, closed 14/11/2023)",
+      "age_or_class_requirement": "For the 2024 academic year, admission was offered only for Class 1 (Provati/Morning shift: 53 seats, Diba/Day shift: 53 seats) and Class 6 (Provati: 55 seats, Diba: 54 seats). Class 1 applicants must be at least 6+ years old.",
+      "admission_fee": "BDT 110 (2024 academic-year application fee), paid via 2 SMS from a Teletalk pre-paid mobile number",
+      "tuition_fee": null,
+      "other_fees": "Seat quotas noted in the 2024 notice: 40% for residents of the school's catchment thanas (Shahjahanpur, Motijheel, Khilgaon), 10% (Class 6 only) for students from government primary schools, 5% for grandchildren of freedom fighters, 5% for siblings/twins, 2% for disabled applicants, 2% for children of Ministry of Education staff",
+      "source": [
+        "http://mgbhs.edu.bd/media/153/WhatsApp-Image-2023-10-21-at-5.53.20-PM.jpeg",
+        "https://www.mgbhs.edu.bd/notice/vrti-bijngpti"
+      ]
+    },
     "source": [
       "https://en.wikipedia.org/wiki/Motijheel_Government_Boys'_High_School",
       "https://www.mgbhs.edu.bd/",
@@ -145,13 +212,33 @@
     "phone": "01715006621",
     "email": "gladdhaka@yahoo.com",
     "medium_id": "bangla-medium",
-    "curriculum_ids": ["national"],
+    "curriculum_ids": [
+      "national"
+    ],
     "school_type": "government",
-    "classes": { "from": "1", "to": "12" },
-    "facilities": ["Playground", "Auditorium"],
+    "classes": {
+      "from": "1",
+      "to": "12"
+    },
+    "facilities": [
+      "Playground",
+      "Auditorium"
+    ],
     "has_playground": true,
     "photos": [],
     "description": "Government Laboratory High School and College is a government boys' school established on 3 September 1961 in the New Market area of Dhaka, originally created to support teacher training practice.",
+    "admission": {
+      "process": "Fully online via the centralized gsa.teletalk.com.bd (DSHE) system; the school does not distribute physical admission forms. Applicants may select up to 5 schools; selection is by digital lottery, no admission test permitted per the national circular.",
+      "start_month": "Late October to mid-November (per the 2024 academic-year notice dated 19/10/2023: online application and fee window 24/10/2023 to 14/11/2023)",
+      "age_or_class_requirement": "For the 2024 academic year, admission was offered for Class 1 and Class 2 only, in Provati (Morning) and Diba (Day) branches at the Dhanmondi campus. Class 1 applicants must be 6+ years old as of 1 January of the admission year. Stated catchment thanas: New Market, Dhanmondi, Kolabagan.",
+      "admission_fee": "BDT 110 (2024 academic-year application fee), payable only via SMS from a Teletalk pre-paid mobile number",
+      "tuition_fee": null,
+      "other_fees": null,
+      "source": [
+        "https://glabdhaka.edu.bd/media/676/ADMISSION-2024.pdf",
+        "https://www.glabdhaka.edu.bd/notice/2024-sikshabrshe-siksharthee-vrti-bijngpti-oo-vrtir-abedn-frm-puurner-niymablee"
+      ]
+    },
     "source": [
       "https://en.wikipedia.org/wiki/Government_Laboratory_High_School",
       "https://www.sohopathi.com/govt-laboratory-high-school-and-college/",
@@ -172,13 +259,38 @@
     "phone": "+880258153774",
     "email": "drmc_bd@yahoo.com",
     "medium_id": "bangla-medium",
-    "curriculum_ids": ["national"],
+    "curriculum_ids": [
+      "national"
+    ],
     "school_type": "government",
-    "classes": { "from": "3", "to": "12" },
-    "facilities": ["Science labs", "Library", "Auditorium", "Playground", "Hostel", "Transport", "Cafeteria"],
+    "classes": {
+      "from": "3",
+      "to": "12"
+    },
+    "facilities": [
+      "Science labs",
+      "Library",
+      "Auditorium",
+      "Playground",
+      "Hostel",
+      "Transport",
+      "Cafeteria"
+    ],
     "has_playground": true,
     "photos": [],
     "description": "Dhaka Residential Model College (DRMC) is a public autonomous residential institution founded on 5 May 1960 by President Ayub Khan, located on a 52-acre campus in Mohammadpur and described as the largest public boarding school and college in Bangladesh.",
+    "admission": {
+      "process": "DRMC runs its own admission process separate from the general gsa.teletalk system, via its own portal (drmc.edu.bd). For Class 3 and Class 6, selection is by a public lottery draw held at DRMC premises. For other classes, an admission test is held and a merit list plus waiting list is published, followed by document submission and fee payment for final admission.",
+      "start_month": null,
+      "age_or_class_requirement": "Admission open for Class 3 (Bangla and English medium), Class 6, Class 8 (English version), Class 9, and Class 11 in different cycles, per notices referenced on the official site.",
+      "admission_fee": null,
+      "tuition_fee": null,
+      "other_fees": null,
+      "source": [
+        "https://www.drmc.edu.bd/",
+        "https://www.drmc.edu.bd/Pages/AddmissionAid/Admission-Notice.aspx"
+      ]
+    },
     "source": [
       "https://en.wikipedia.org/wiki/Dhaka_Residential_Model_College",
       "https://www.drmc.edu.bd/",
@@ -199,13 +311,19 @@
     "phone": "+880-2-58616448",
     "email": "info@abdurroufcollege.ac.bd",
     "medium_id": "bangla-medium",
-    "curriculum_ids": ["national"],
+    "curriculum_ids": [
+      "national"
+    ],
     "school_type": "government",
-    "classes": { "from": "Nursery", "to": "12" },
+    "classes": {
+      "from": "Nursery",
+      "to": "12"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Bir Shreshtha Munshi Abdur Rouf Public College is a government institution run under Border Guard Bangladesh (BGB), located at the BGB headquarters in Peelkhana, Dhaka. It was established on 1 January 1984 and renamed in 2011 after Lance Naik Munshi Abdur Rouf.",
+    "admission": null,
     "source": [
       "https://www.abdurroufcollege.ac.bd/",
       "https://www.sohopathi.com/bir-shrestha-munshi-abdur-rouf-border-guard-bangladesh-college/",
@@ -226,13 +344,38 @@
     "phone": "01309-132143",
     "email": "sagc1957@gmail.com",
     "medium_id": "bangla-medium",
-    "curriculum_ids": ["national"],
+    "curriculum_ids": [
+      "national"
+    ],
     "school_type": "government",
-    "classes": { "from": "Nursery", "to": "12" },
-    "facilities": ["Science labs", "Computer lab", "Library", "Auditorium", "Playground", "Canteen", "Transport"],
+    "classes": {
+      "from": "Nursery",
+      "to": "12"
+    },
+    "facilities": [
+      "Science labs",
+      "Computer lab",
+      "Library",
+      "Auditorium",
+      "Playground",
+      "Canteen",
+      "Transport"
+    ],
     "has_playground": true,
     "photos": [],
     "description": "Shaheed Bir Uttam Lt. Anwar Girls' School and College is a girls' institution under Bangladesh Army authority inside Dhaka Cantonment, established in 1957 and converted from English to Bengali medium in 1974.",
+    "admission": {
+      "process": "Online application through the college's own website (sagc.edu.bd), separate from the general gsa.teletalk system (college is run by the Bangladesh Army). For Nursery admission, selection includes a lottery/exam-style draw held on campus, conducted separately for Bengali medium (morning and afternoon shifts) and English medium.",
+      "start_month": "For the 2024-2025 nursery cycle: applications 1 October - 9 November 2024, with lottery/draw sessions 17-20 and 24 November 2024",
+      "age_or_class_requirement": "Nursery class admission (Bengali medium morning shift, Bengali medium afternoon shift, English medium)",
+      "admission_fee": null,
+      "tuition_fee": null,
+      "other_fees": null,
+      "source": [
+        "https://sagc.edu.bd/admission/",
+        "https://sagc.edu.bd/online-admission/"
+      ]
+    },
     "source": [
       "https://sagc.edu.bd/",
       "https://en.wikipedia.org/wiki/Shaheed_Bir_Uttam_Lt._Anwar_Girls_College",
@@ -253,13 +396,30 @@
     "phone": null,
     "email": null,
     "medium_id": "bangla-medium",
-    "curriculum_ids": ["national"],
+    "curriculum_ids": [
+      "national"
+    ],
     "school_type": "government",
-    "classes": { "from": "1", "to": "10" },
+    "classes": {
+      "from": "1",
+      "to": "10"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Adamjee Cantonment Public School is an all-boys public school run by the Bangladesh Army in Dhaka Cantonment, founded on 16 February 1960, primarily serving children of Army personnel with both Bangla-medium and English-version streams; a linked Adamjee Cantonment College provides higher secondary education.",
+    "admission": {
+      "process": "Online-only application via the school's own portal (acps.edu.bd/online-admission); stages are application submission, document verification, a lottery draw, and final admission (cantonment/military-run school with its own civil vs. army/cantonment quota categories). Class One offered in Morning shift (Bangla and English version) and Day shift.",
+      "start_month": "November (2026 academic-year cycle: circular released 16 October 2025; online application window 1-30 November 2025; lottery result published 15 December 2025)",
+      "age_or_class_requirement": "Class One applicants must be 6 to 7 years old as of 1 January 2026",
+      "admission_fee": null,
+      "tuition_fee": null,
+      "other_fees": "Application fee reported to differ between civil-category and army/cantonment-quota applicants, but the exact amounts could not be confirmed from an accessible official source",
+      "source": [
+        "https://acps.edu.bd/admission-circular",
+        "https://www.acps.edu.bd/"
+      ]
+    },
     "source": [
       "https://en.wikipedia.org/wiki/Adamjee_Cantonment_Public_School",
       "https://en.wikipedia.org/wiki/Adamjee_Cantonment_College"
@@ -279,13 +439,33 @@
     "phone": null,
     "email": null,
     "medium_id": "bangla-medium",
-    "curriculum_ids": ["national"],
+    "curriculum_ids": [
+      "national"
+    ],
     "school_type": "government",
-    "classes": { "from": "KG", "to": "12" },
-    "facilities": ["Playground", "Basketball court"],
+    "classes": {
+      "from": "KG",
+      "to": "12"
+    },
+    "facilities": [
+      "Playground",
+      "Basketball court"
+    ],
     "has_playground": true,
     "photos": [],
     "description": "Birshreshtha Noor Mohammad Public College, formerly Rifles Public School & College, is a government institution run by Border Guard Bangladesh (BGB) at Peelkhana, Dhaka, founded on 1 August 1977 and later renamed in honour of freedom fighter Noor Mohammad Sheikh. It offers both Bengali and English-version streams from KG to Grade 12.",
+    "admission": {
+      "process": "Online application via the centralized gsa.teletalk.com.bd (DSHE) system, covering Play, KG, and Classes 3-9; selection by government-run digital lottery (MAUSH). For Play/KG, parents attend the lottery draw program in person with the applicant's admit card.",
+      "start_month": "November-December (2026 academic-year cycle: applications 21 November - 5 December 2025)",
+      "age_or_class_requirement": "Admission open for Play, KG, and Classes 3 through 9",
+      "admission_fee": "BDT 200 (admission application fee, as stated for the 2026 academic-year cycle)",
+      "tuition_fee": null,
+      "other_fees": null,
+      "source": [
+        "https://www.noormohammadcollege.ac.bd/",
+        "https://www.noormohammadcollege.ac.bd/download/admission-circular/null"
+      ]
+    },
     "source": [
       "https://en.wikipedia.org/wiki/Birshrestha_Noor_Mohammad_Public_College",
       "https://www.noormohammadcollege.ac.bd/",
@@ -306,13 +486,19 @@
     "phone": null,
     "email": null,
     "medium_id": "bangla-medium",
-    "curriculum_ids": ["national"],
+    "curriculum_ids": [
+      "national"
+    ],
     "school_type": "semi-government",
-    "classes": { "from": "KG", "to": "12" },
+    "classes": {
+      "from": "KG",
+      "to": "12"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Agrani School and College is a co-educational institution in Azimpur, Dhaka, founded in 1957 by Dr Kazi Anwara Mansoor as Azimpur Kindergarten. It was upgraded to a secondary school in 1967 and introduced higher secondary courses in 1994, following the Bangla-medium curriculum under Dhaka Education Board.",
+    "admission": null,
     "source": [
       "https://en.banglapedia.org/index.php/Agrani_School_and_College",
       "https://en.wikipedia.org/wiki/Agrani_School_and_College",
@@ -333,13 +519,35 @@
     "phone": null,
     "email": null,
     "medium_id": null,
-    "curriculum_ids": ["national"],
+    "curriculum_ids": [
+      "national"
+    ],
     "school_type": "government",
-    "classes": { "from": null, "to": null },
-    "facilities": ["Library", "Science lab", "Playground", "Hockey field"],
+    "classes": {
+      "from": null,
+      "to": null
+    },
+    "facilities": [
+      "Library",
+      "Science lab",
+      "Playground",
+      "Hockey field"
+    ],
     "has_playground": true,
     "photos": [],
     "description": "Armanitola Government High School is a government boys' school in Old Dhaka, established in 1904 as an experimental school of the Dhaka Teachers' Training College and converted into a full government school in 1960.",
+    "admission": {
+      "process": "Not confirmed from an official source for this specific school (no official website found). General inference only: as a Dhaka government secondary school, it is required to admit via the centralized DSHE online lottery portal (gsa.teletalk.com.bd) for Primary level (Class III, V) and Secondary level (Class VI, VIII, IX) in Bangla medium - no admission test, digital lottery selection.",
+      "start_month": null,
+      "age_or_class_requirement": null,
+      "admission_fee": null,
+      "tuition_fee": null,
+      "other_fees": null,
+      "source": [
+        "https://gsa.teletalk.com.bd/",
+        "http://deb108129.dhakaeducationboard.gov.bd/"
+      ]
+    },
     "source": [
       "https://en.wikipedia.org/wiki/Armanitola_Government_High_School",
       "https://en.banglapedia.org/index.php/Armanitola_Government_High_School",
@@ -360,13 +568,32 @@
     "phone": null,
     "email": null,
     "medium_id": null,
-    "curriculum_ids": ["national"],
+    "curriculum_ids": [
+      "national"
+    ],
     "school_type": "government",
-    "classes": { "from": null, "to": null },
-    "facilities": ["Hostel"],
+    "classes": {
+      "from": null,
+      "to": null
+    },
+    "facilities": [
+      "Hostel"
+    ],
     "has_playground": null,
     "photos": [],
     "description": "Kamrunnessa Government Girls High School is a public secondary school for girls in Tikatuli, Old Dhaka. It began as a branch of Eden College, separated and was renamed in 1924, and became a government school after being nationalised in 1947.",
+    "admission": {
+      "process": "Not confirmed from an official source for this specific school (no dedicated official website found). General inference only: as a Dhaka government girls' secondary school, it is expected to admit via the centralized DSHE online lottery portal (gsa.teletalk.com.bd) - no admission test, digital lottery selection.",
+      "start_month": null,
+      "age_or_class_requirement": null,
+      "admission_fee": null,
+      "tuition_fee": null,
+      "other_fees": null,
+      "source": [
+        "https://gsa.teletalk.com.bd/",
+        "https://deb108504.dhakaeducationboard.gov.bd/"
+      ]
+    },
     "source": [
       "https://en.wikipedia.org/wiki/Kamrunnessa_Government_Girls_High_School",
       "https://en.banglapedia.org/index.php/Kamrunnessa_Govt_Girls_High_School",
@@ -387,13 +614,29 @@
     "phone": "+880258610577",
     "email": "malia1780dhaka@gmail.com",
     "medium_id": "madrasah",
-    "curriculum_ids": ["dakhil"],
+    "curriculum_ids": [
+      "dakhil"
+    ],
     "school_type": "government",
-    "classes": { "from": "Ebtedayi", "to": "Fazil" },
+    "classes": {
+      "from": "Ebtedayi",
+      "to": "Fazil"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Government Madrasah-e-Alia is a government Islamic educational institution in Bakshibazar, Chawkbazar, Dhaka, offering education from Ebtedayi through Fazil level; it is one of the oldest madrasahs in the country, with roots dating to 1780.",
+    "admission": {
+      "process": "Admission is processed through the institution's own online EMS portal (dhkgovmalia.eshiksaems.com), linked from the official website.",
+      "start_month": null,
+      "age_or_class_requirement": null,
+      "admission_fee": null,
+      "tuition_fee": null,
+      "other_fees": null,
+      "source": [
+        "https://www.dhkgovmalia.edu.bd/en"
+      ]
+    },
     "source": [
       "https://www.dhkgovmalia.edu.bd/en",
       "https://en.wikipedia.org/wiki/Government_Madrasah-e-Alia"
@@ -413,13 +656,29 @@
     "phone": null,
     "email": "tamirulmillat24@gmail.com",
     "medium_id": "madrasah",
-    "curriculum_ids": ["dakhil"],
+    "curriculum_ids": [
+      "dakhil"
+    ],
     "school_type": "private",
-    "classes": { "from": "Ebtedayi", "to": "Kamil" },
+    "classes": {
+      "from": "Ebtedayi",
+      "to": "Kamil"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Tamirul Millat Kamil Madrasah is a non-government Alia madrasah in Jatrabari, Dhaka, run by the Tamirul Millat Trust; established in 1963 and recognized at Kamil level in 1979, it offers levels from Ebtedayi through Kamil combining religious and general education.",
+    "admission": {
+      "process": "Online admission via portals on the official website, separate for Shishu (pre-primary) through Class 9, for Alim, and for Fazil/Kamil levels; admission tests are conducted for class placement; separate application required for hostel admission; fees can be paid online.",
+      "start_month": null,
+      "age_or_class_requirement": "Admission open across levels: Shishu (pre-primary) to Class 9, Hifz, Alim, Fazil (Pass/Honours), and Kamil.",
+      "admission_fee": null,
+      "tuition_fee": "Website states various class-based fees but does not list amounts.",
+      "other_fees": null,
+      "source": [
+        "https://tmt.edu.bd/"
+      ]
+    },
     "source": [
       "https://tmt.edu.bd/",
       "https://locator.eduportalbd.com/institutes/?ins=108478",
@@ -440,13 +699,31 @@
     "phone": "01712891493",
     "email": null,
     "medium_id": "madrasah",
-    "curriculum_ids": ["dakhil"],
+    "curriculum_ids": [
+      "dakhil"
+    ],
     "school_type": "private",
-    "classes": { "from": "Ebtedayi", "to": "Kamil" },
+    "classes": {
+      "from": "Ebtedayi",
+      "to": "Kamil"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Darunnazat Siddikia Kamil Madrasah is a non-government Alia madrasah in Sarulia, Demra, Dhaka, established in 1990 and officially recognized at the Kamil level in 2006; it offers Hafez, Ebtedayi, Dakhil, Alim, Fazil and Kamil level education.",
+    "admission": {
+      "process": "Admission forms distributed at the madrasah; candidates take a written and oral entrance exam; class 9 admission follows JDC results; higher classes (Alim/Fazil/Kamil) follow Bangladesh Madrasah Education Board/university announcements.",
+      "start_month": "For pre-primary through Class 8: forms distributed starting first week of December, with written/oral exams in December. Class 9 admission begins in early January (after JDC results).",
+      "age_or_class_requirement": "Nazera (Quran reading) program: maximum age 7 years. Hifdh (Quran memorization) program: maximum age 12 years.",
+      "admission_fee": null,
+      "tuition_fee": null,
+      "other_fees": "Website references class-wise fees, session fees, and hostel/housing charges, but exact Taka amounts are only in linked PDF notices that could not be accessed.",
+      "source": [
+        "https://dskm.ac.bd/addmission-time",
+        "https://dskm.ac.bd/terms-of-admission",
+        "https://dskm.ac.bd/"
+      ]
+    },
     "source": [
       "https://locator.eduportalbd.com/institutes/?ins=107906",
       "https://www.sohopathi.com/darunnazat-siddikia-kamil-mdarasah/",
@@ -467,13 +744,19 @@
     "phone": "01819147632",
     "email": null,
     "medium_id": "madrasah",
-    "curriculum_ids": ["dakhil"],
+    "curriculum_ids": [
+      "dakhil"
+    ],
     "school_type": "private",
-    "classes": { "from": null, "to": "Dakhil" },
+    "classes": {
+      "from": null,
+      "to": "Dakhil"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Baridhara Najmul Ulum Dakhil Madrasah is a non-government madrasah in the Badda area of Dhaka, offering education up to the Dakhil level.",
+    "admission": null,
     "source": [
       "https://locator.eduportalbd.com/institutes/contact-info.php?ins=107834",
       "https://www.sohopathi.com/baridhara-najmul-ulum-dakhil-madrash/"
@@ -493,13 +776,29 @@
     "phone": "01912131267",
     "email": null,
     "medium_id": "madrasah",
-    "curriculum_ids": ["dakhil"],
+    "curriculum_ids": [
+      "dakhil"
+    ],
     "school_type": "private",
-    "classes": { "from": null, "to": "Kamil" },
+    "classes": {
+      "from": null,
+      "to": "Kamil"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Mohakhali Darul Ulum Hossainiah Kamil Madrasha is a non-government Alia madrasah located in Mohakhali, Dhaka, offering education up to the Kamil level.",
+    "admission": {
+      "process": "Online application via a Google Form linked from the official website; applicants are directed to review the institution's stated admission policy before applying.",
+      "start_month": null,
+      "age_or_class_requirement": "Admission available across Dakhil, Alim, Fazil, and Kamil levels, including a girls' branch, a Hifz (Quran memorization) department, and a Madani curriculum section.",
+      "admission_fee": null,
+      "tuition_fee": null,
+      "other_fees": null,
+      "source": [
+        "https://mohakhalihossainia.com/"
+      ]
+    },
     "source": [
       "https://locator.eduportalbd.com/institutes/contact-info.php?ins=108030",
       "https://www.sohopathi.com/mohakhali-darul-ulum-hossainiah-kamil-madrasha/"
@@ -519,13 +818,19 @@
     "phone": "+8801819871277",
     "email": null,
     "medium_id": "madrasah",
-    "curriculum_ids": ["dakhil"],
+    "curriculum_ids": [
+      "dakhil"
+    ],
     "school_type": "private",
-    "classes": { "from": null, "to": "Kamil" },
+    "classes": {
+      "from": null,
+      "to": "Kamil"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Quaderia Tayabia Alia Kamil Madrasah is a non-government Alia madrasah in Mohammadpur, Dhaka, founded in 1968 and officially recognized in 1980, offering education up to the Kamil level.",
+    "admission": null,
     "source": [
       "https://locator.eduportalbd.com/institutes/?ins=108244",
       "https://www.sohopathi.com/quaderia-tayabia-alia-kamil-madrasah/"
@@ -545,13 +850,30 @@
     "phone": "01540555226",
     "email": null,
     "medium_id": "madrasah",
-    "curriculum_ids": ["dakhil"],
+    "curriculum_ids": [
+      "dakhil"
+    ],
     "school_type": "private",
-    "classes": { "from": "Class 6", "to": "Alim" },
+    "classes": {
+      "from": "Class 6",
+      "to": "Alim"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Tanjimul Ummah Cadet Madrasah, run by the Tanzimul Ummah Foundation, is a non-government madrasah in Sector 7, Uttara, Dhaka, offering Science and Humanities tracks from Class 6 through Alim level.",
+    "admission": {
+      "process": "Per the Tanzimul Ummah Foundation's general admission document for its Hifz branches (not confirmed specific to this Uttara campus — confirm directly with the school): admission form costs 500 Taka; applicants submit photos and parents' NID copies; written and oral entrance tests (100 marks total) held by class.",
+      "start_month": null,
+      "age_or_class_requirement": "Entry for Class 2 through Class 7 with stated age ranges: Class 2 (7-8 yrs), Class 3 (8-9 yrs), Class 4 (9-10 yrs), Class 5 (10-11 yrs), Class 6 (11-12 yrs), Class 7 (12-13 yrs).",
+      "admission_fee": "Per the foundation's general Hifz-branch document (not confirmed specific to this campus): Residential total 30,000 Taka; Day-care total 20,000 Taka; Non-residential total 20,000 Taka.",
+      "tuition_fee": "Per the foundation's general Hifz-branch document (not confirmed specific to this campus): Monthly tuition 3,000 Taka; Residential total monthly ~10,000 Taka; Day-care total monthly ~9,000 Taka; Non-residential total monthly ~5,500 Taka.",
+      "other_fees": "Additional annual fees (~14,400 Taka combined per foundation document) covering admission form, ID, exams, supplies, uniforms, and magazine.",
+      "source": [
+        "https://www.tanzimulummah.org/details/51/vrti-sngkrant-tthzablee-tanzeemul-ummah-faundesn-pricalit-hifz-sakhasmuuher-jnz",
+        "https://www.tanzimulummah.org/campus-by-division/5/dhaka"
+      ]
+    },
     "source": [
       "https://locator.eduportalbd.com/institutes/?ins=108562",
       "https://www.tanzimulummah.org/campus-by-division/5/dhaka",
@@ -572,13 +894,19 @@
     "phone": null,
     "email": null,
     "medium_id": "madrasah",
-    "curriculum_ids": ["dakhil"],
+    "curriculum_ids": [
+      "dakhil"
+    ],
     "school_type": "private",
-    "classes": { "from": null, "to": "Kamil" },
+    "classes": {
+      "from": null,
+      "to": "Kamil"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Uttar Badda Islamia Kamil Madrasah is a non-government Alia madrasah located in Uttar Badda, Dhaka, offering education up to the Kamil level.",
+    "admission": null,
     "source": [
       "https://locator.eduportalbd.com/institutes/contact-info.php?ins=107835",
       "https://www.sohopathi.com/uttar-badda-islamia-kamil-madrasah/"
@@ -598,13 +926,19 @@
     "phone": null,
     "email": null,
     "medium_id": "madrasah",
-    "curriculum_ids": ["dakhil"],
+    "curriculum_ids": [
+      "dakhil"
+    ],
     "school_type": "private",
-    "classes": { "from": null, "to": "Kamil" },
+    "classes": {
+      "from": null,
+      "to": "Kamil"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Hazrat Shah Ali Bagdadi (R.) Kamil Madrasah is a non-government Alia madrasah in Mirpur-1, Dhaka, offering Dakhil, Alim and Kamil level Islamic education.",
+    "admission": null,
     "source": [
       "https://locator.eduportalbd.com/institutes/?ins=108202",
       "https://www.facebook.com/shahali.kamil.madrasah/"
@@ -624,13 +958,19 @@
     "phone": null,
     "email": null,
     "medium_id": "madrasah",
-    "curriculum_ids": ["dakhil"],
+    "curriculum_ids": [
+      "dakhil"
+    ],
     "school_type": "private",
-    "classes": { "from": null, "to": "Dakhil" },
+    "classes": {
+      "from": null,
+      "to": "Dakhil"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Dhaka Mohammadia Dakhil Madrasah is a non-government madrasah located in Shyampur, Dhaka, offering education up to the Dakhil level.",
+    "admission": null,
     "source": [
       "https://locator.eduportalbd.com/institutes/contact-info.php?ins=108479",
       "https://locator.eduportalbd.com/institutes/?ins=108479"
@@ -650,13 +990,32 @@
     "phone": "+880-2-48112367",
     "email": "info@southbreezeschoolbd.com",
     "medium_id": "english-medium",
-    "curriculum_ids": ["edexcel"],
+    "curriculum_ids": [
+      "edexcel"
+    ],
     "school_type": "private",
-    "classes": { "from": "Playgroup", "to": "A-Level" },
+    "classes": {
+      "from": "Playgroup",
+      "to": "A-Level"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "South Breeze School is a private English-medium school founded in 1986, with campuses in Dhanmondi/Lalmatia and Uttara, registered with Pearson Edexcel UK and offering education from Playgroup to A-Levels.",
+    "admission": {
+      "process": "Playgroup: collect form from the school front office or via email; child and parents are then invited for an on-campus interview. Other classes (subject to seat availability): submit a written application with child's/parents' details and latest report card; candidates sit written exams in English and Mathematics, followed by a verbal interview with parents; Class IX applicants may also be examined on O' Level subject areas.",
+      "start_month": "Playgroup: applications open in September of the previous year (90 seats at Uttara campus, 60 at Dhanmondi campus). Other classes: applications open in May of the same year, subject to seat availability.",
+      "age_or_class_requirement": null,
+      "admission_fee": "A non-refundable admission fee is charged at enrollment; exact amount not published on site (families directed to the Accounts Office).",
+      "tuition_fee": null,
+      "other_fees": "A security deposit is collected to cover unpaid fees or withdrawal-related adjustments (amount not published). Financial assistance available at discretion of the School Office for deserving candidates.",
+      "source": [
+        "https://southbreezeschoolbd.com/admission/",
+        "https://southbreezeschoolbd.com/admission/admission-process/",
+        "https://southbreezeschoolbd.com/admission/how-to-apply/",
+        "https://southbreezeschoolbd.com/admission/fees/"
+      ]
+    },
     "source": [
       "https://southbreezeschoolbd.com/",
       "https://southbreeze.school/academic/all-branches",
@@ -677,13 +1036,35 @@
     "phone": "+880-2-9642602550",
     "email": "info@sfxghis.school",
     "medium_id": "english-medium",
-    "curriculum_ids": ["cambridge"],
+    "curriculum_ids": [
+      "cambridge"
+    ],
     "school_type": "private",
-    "classes": { "from": "KG-I", "to": "XII" },
-    "facilities": ["Library", "Science laboratories", "Computer labs", "Sports fields"],
+    "classes": {
+      "from": "KG-I",
+      "to": "XII"
+    },
+    "facilities": [
+      "Library",
+      "Science laboratories",
+      "Computer labs",
+      "Sports fields"
+    ],
     "has_playground": true,
     "photos": [],
     "description": "Established in 1912 by the Sisters of Our Lady of the Missions (RNDM), SFX Greenherald is a Catholic-administered English-medium school in Mohammadpur, widely cited as the first English medium school in Bangladesh, offering Cambridge O and A-Level examinations.",
+    "admission": {
+      "process": "Admission forms are submitted at the School Office during interview time. Written admission tests are given: Classes KG II-V in English and Mathematics; Classes VI-IX in Mathematics, English, Bangla, and General Science. AS & A Level entry requires a minimum Grade B in prior qualifications.",
+      "start_month": "Kindergarten admission forms become available in January each year; applications for Classes KG II-IX are accepted from January through May 28 annually.",
+      "age_or_class_requirement": null,
+      "admission_fee": null,
+      "tuition_fee": "Paid monthly at the Accounts Counter; exact amount not published on site.",
+      "other_fees": "Late payment fine of Tk. 10 per day on monthly fees paid after the 15th of the month; Tk. 10 charge for a lost payment card.",
+      "source": [
+        "https://sfxghis.school/index.php/pages/faqs",
+        "https://sfxghis.school/index.php/pages/fees_payment"
+      ]
+    },
     "source": [
       "https://sfxghis.school/",
       "https://sfxghis.school/index.php/pages/contact",
@@ -704,13 +1085,34 @@
     "phone": "01810199272",
     "email": "info@mlis.edu.bd",
     "medium_id": "english-medium",
-    "curriculum_ids": ["cambridge", "edexcel"],
+    "curriculum_ids": [
+      "cambridge",
+      "edexcel"
+    ],
     "school_type": "private",
-    "classes": { "from": "PG-KG", "to": "Grade 12" },
-    "facilities": ["Science laboratories", "Multimedia classrooms", "Library (10,000+ volumes)"],
+    "classes": {
+      "from": "PG-KG",
+      "to": "Grade 12"
+    },
+    "facilities": [
+      "Science laboratories",
+      "Multimedia classrooms",
+      "Library (10,000+ volumes)"
+    ],
     "has_playground": null,
     "photos": [],
     "description": "Founded in 1972, Maple Leaf International School is a long-established English-medium school in Dhanmondi following the British curriculum, accredited by the Government of Bangladesh, Edexcel, and Cambridge International Examinations, leading to IGCSE and A-Levels.",
+    "admission": {
+      "process": "Play Group/Nursery-Class X: collect admission form from the Admission Office during a designated period, attend an interview with the applicant and parents, submit required documents (form, academic transcripts, birth certificate, passport photos), and pay the admission fee at the Accounts Section. Classes XI-XII: submit documents (form, IGCSE results/certificates, passport photos) before the interview, attend an interview, and pay the admission fee.",
+      "start_month": "Play Group-Class X: forms available from October 1 (for the January-December session) or April 1 (for the July-June session). Classes XI-XII: form collection deadlines are December 20 (Jan-Dec session) or May 15 (July-June session).",
+      "age_or_class_requirement": null,
+      "admission_fee": null,
+      "tuition_fee": null,
+      "other_fees": null,
+      "source": [
+        "https://mlis.edu.bd/admission/"
+      ]
+    },
     "source": [
       "https://mlis.edu.bd/",
       "https://mlis.edu.bd/about-us/",
@@ -731,13 +1133,30 @@
     "phone": "+88 01712508981",
     "email": "admin@mastermindschool.org",
     "medium_id": "english-medium",
-    "curriculum_ids": ["cambridge", "edexcel"],
+    "curriculum_ids": [
+      "cambridge",
+      "edexcel"
+    ],
     "school_type": "private",
-    "classes": { "from": "Playgroup", "to": "A-Level" },
+    "classes": {
+      "from": "Playgroup",
+      "to": "A-Level"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Established in 1997, Mastermind English Medium School has campuses in Dhanmondi and Uttara and was the first English-medium school in Bangladesh to offer both Pearson Edexcel and Cambridge O-Level and A-Level qualifications.",
+    "admission": {
+      "process": "Collect the admission form from the school office (or request a softcopy if abroad), complete it and submit with required documents (birth certificate + 2 photocopies, previous class marksheet/certificate if applicable, guardian's NID and tax return slip photocopy, photos, transfer certificate), then confirm admission and pay fees. Play Group and Nursery: informal interaction session, no written test. KG1 through Class IX: written assessment in English and Mathematics plus an interview.",
+      "start_month": "2026 session classes begin July 26, 2026 (Play Group-Class X) and July 19, 2026 (Class XI-XII); admissions were open as of the site check.",
+      "age_or_class_requirement": "Play Group: minimum age 3+. Nursery: minimum age 4+. Class 1-5: requires previous class certificate. Class 6-8: must have passed the previous class.",
+      "admission_fee": "BDT 500, non-refundable application/form fee, collected at form submission.",
+      "tuition_fee": "Listed on site as \"To be announced\" - not disclosed.",
+      "other_fees": null,
+      "source": [
+        "https://mastermind.edu.bd/admission/"
+      ]
+    },
     "source": [
       "https://mastermind.edu.bd/",
       "https://mastermind.edu.bd/about/",
@@ -758,13 +1177,37 @@
     "phone": "+880255060039",
     "email": "info@manaratcollege.edu.bd",
     "medium_id": "english-medium",
-    "curriculum_ids": ["cambridge"],
+    "curriculum_ids": [
+      "cambridge"
+    ],
     "school_type": "private",
-    "classes": { "from": "KG", "to": "A-Level" },
-    "facilities": ["Playgrounds", "Computer science labs", "Science laboratories", "Transport services"],
+    "classes": {
+      "from": "KG",
+      "to": "A-Level"
+    },
+    "facilities": [
+      "Playgrounds",
+      "Computer science labs",
+      "Science laboratories",
+      "Transport services"
+    ],
     "has_playground": true,
     "photos": [],
     "description": "Manarat Dhaka International School and College (MDIC) is a trust-owned, non-profit English-medium school in Gulshan offering the Cambridge curriculum through O-Level and A-Level alongside moral and Islamic education, with an additional branch in Uttara.",
+    "admission": {
+      "process": "Parents purchase the admission form, complete it, and submit it to the fees collection section along with the required attachments specified in the admission notice; selected applicants and parents are called for an interview, and an admission test is administered for most classes. An online application option is also available.",
+      "start_month": "Playgroup & Nursery: forms distributed from December or January; other classes are admitted based on seat vacancy at the start of the academic year in July.",
+      "age_or_class_requirement": "Playgroup: between 3 to 4 years of age.",
+      "admission_fee": null,
+      "tuition_fee": null,
+      "other_fees": "Quarterly tuition payment late fees: Tk. 50/week during the first month overdue, Tk. 100/week during the second month overdue; after 2 consecutive unpaid months the student is struck off the attendance register, reinstatement requires a Tk. 7,000 fine plus all unpaid fees. Base admission and tuition fee amounts are not published on the official site.",
+      "source": [
+        "https://www.manaratcollege.edu.bd/admission-application-process",
+        "https://www.manaratcollege.edu.bd/admission-general-information",
+        "https://manaratcollege.edu.bd/help-faq",
+        "https://www.manaratcollege.edu.bd/pay-fees-general-info"
+      ]
+    },
     "source": [
       "https://www.manaratcollege.edu.bd/",
       "https://en.wikipedia.org/wiki/Manarat_Dhaka_International_School_and_College",
@@ -785,13 +1228,35 @@
     "phone": null,
     "email": "admissions@isdbd.org",
     "medium_id": "english-medium",
-    "curriculum_ids": ["ib"],
+    "curriculum_ids": [
+      "ib"
+    ],
     "school_type": "private",
-    "classes": { "from": "Playgroup", "to": "Grade 12" },
-    "facilities": ["25m heated pool", "350-seat auditorium", "Science labs", "Library", "Sports facilities"],
+    "classes": {
+      "from": "Playgroup",
+      "to": "Grade 12"
+    },
+    "facilities": [
+      "25m heated pool",
+      "350-seat auditorium",
+      "Science labs",
+      "Library",
+      "Sports facilities"
+    ],
     "has_playground": true,
     "photos": [],
     "description": "International School Dhaka (ISD), founded in 1999 on a 5.5-acre campus in Bashundhara, is an IB World School (code 002163) authorized to offer the full IB continuum (PYP, MYP, DP), and is accredited by CIS and NEASC.",
+    "admission": {
+      "process": "6-stage process: (1) Apply online with ID, school reports, vaccination records, and a $250 non-refundable application fee; (2) Application reviewed by Admissions Director and Principal; (3) Assessments (MAP testing, classroom observations) scheduled by grade level; (4) Family meets with admissions team for a decision, written offer if accepted; (5) Enrollment - forms, orientation, IT setup, uniform ordering, buddy assignment; (6) Student begins school.",
+      "start_month": "School year begins in August (Semester 1); Semester 2 begins late January. Recommended application deadlines: June 1 for August intake, December 1 for January intake.",
+      "age_or_class_requirement": "Playgroup: age 2+; Nursery: age 3+; Pre-Kindergarten: age 4+; Kindergarten: age 5+; Grade 1: age 6+. Admits through Grade 12.",
+      "admission_fee": "USD $8,000 one-time, non-refundable (excludes 15% VAT), payable after acceptance; plus a non-refundable Application Fee of USD $250 due with the application; refundable Deposit of USD $500 for new students (excluding Playgroup/Nursery).",
+      "tuition_fee": "Annual tuition (USD, excludes 15% VAT): Playgroup Half Day $5,000; Playgroup Full Day $7,000; Nursery $8,072; Pre-Kindergarten $17,026; Kindergarten $23,306; Grades 1-2 $23,980; Grades 3-5 $26,066; Grades 6-8 $32,150; Grades 9-10 $34,802; Grades 11-12 $38,482.",
+      "other_fees": "Optional School Bus: $1,902-$2,852/year depending on route. Optional Lunch: $570-$2,347/year depending on grade. Piano/Guitar lessons: $1,650/year. Mandatory 'Week Without Walls' program (Grades 6-12): $2,800-$4,000/year. All fees exclude 15% VAT.",
+      "source": [
+        "https://www.isdbd.org/admissions"
+      ]
+    },
     "source": [
       "https://www.isdbd.org/about-us",
       "https://www.ibo.org/en/school/002163/",
@@ -812,13 +1277,32 @@
     "phone": "01678308554",
     "email": "info@academiaschool.edu.bd",
     "medium_id": "english-medium",
-    "curriculum_ids": ["cambridge", "edexcel"],
+    "curriculum_ids": [
+      "cambridge",
+      "edexcel"
+    ],
     "school_type": "private",
-    "classes": { "from": "Playgroup", "to": "A-Level" },
+    "classes": {
+      "from": "Playgroup",
+      "to": "A-Level"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Established in 2002, Academia is an English-medium school with its main campus in Lalmatia and additional branches across Dhaka (including Mirpur, Gulshan, Uttara, Wari, Malibagh and Banasree), following the Edexcel and Cambridge curricula from Playgroup to A-Levels.",
+    "admission": {
+      "process": "7 steps: (1) obtain the prospectus; (2) complete and submit the application form; (3) oral interaction for Pre-Primary candidates with staff and parents; (4) written admission test required for KG-I through Class IX applicants regardless of prior report cards; (5) admission result notified via SMS; (6) pay fees and complete the transport form if needed; (7) arrange uniforms, books, and supplies per instructions. A-Level (Classes XI-XII) admission occurs twice yearly.",
+      "start_month": "Academic year runs July-June. A-Level admission windows: January/February and July/August intakes.",
+      "age_or_class_requirement": "Play Group: child must be 3 years old by July/August. Nursery: child must be 4 by July/August and have completed one Play Group year at an equivalent institution. A-Level (Class XI): requires IGCSE O-Level results for at least 5 subjects including English Language, Bangla Language, and Mathematics.",
+      "admission_fee": "Tk. 400 (BDT), one-time, non-refundable, for all classes Play Group through Class Twelve (per 2026-2027 session School Fees document).",
+      "tuition_fee": "Monthly tuition (BDT), 2026-2027 session: Play Group-KG-II approx. Tk. 8,500-9,500/month; Classes One-Five approx. Tk. 9,700-10,500/month; Classes Six-Ten approx. Tk. 10,700-11,000/month; Classes Eleven-Twelve approx. Tk. 10,000/month.",
+      "other_fees": "Annual Year Book fee: Tk. 100. Annual ID Card fee: Tk. 100. Transport (monthly): Tk. 5,000 (up to 2km) / Tk. 6,000 (above 2km). Late payment penalty: Tk. 500 (first late month), Tk. 1,000 (subsequent). Dishonoured cheque fine: Tk. 1,000.",
+      "source": [
+        "https://academiaschool.edu.bd/",
+        "https://docs.google.com/document/d/1UFV8_156Kjag1AET1vKmL86MS3gBZWuiUPPdQIbsDzM",
+        "https://docs.google.com/document/d/1IwxAfafyd8VpWH1GMB14aFeLe5F6XUz1H-Nb4pf8UIU"
+      ]
+    },
     "source": [
       "https://academiaschool.edu.bd/",
       "https://academiaschool.edu.bd/about-academia/",
@@ -839,13 +1323,20 @@
     "phone": "+880 2 58954042",
     "email": "aksdhaka@dhaka.net",
     "medium_id": "english-medium",
-    "curriculum_ids": ["cambridge", "ib"],
+    "curriculum_ids": [
+      "cambridge",
+      "ib"
+    ],
     "school_type": "private",
-    "classes": { "from": "Preschool", "to": "Grade 12" },
+    "classes": {
+      "from": "Preschool",
+      "to": "Grade 12"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Founded in 1988 by the Aga Khan Development Network, Aga Khan School, Dhaka is a private English-medium school in Uttara offering the National Curriculum for England leading to Cambridge IGCSE and A-Levels, and has been an authorized IB World School (PYP and DP) since April 2009.",
+    "admission": null,
     "source": [
       "https://www.agakhanschools.org/Bangladesh/AKSD/Curriculum/",
       "https://en.wikipedia.org/wiki/Aga_Khan_School,_Dhaka",
@@ -866,13 +1357,37 @@
     "phone": "+880 1765-855555",
     "email": "info@ois.edu.bd",
     "medium_id": "english-medium",
-    "curriculum_ids": ["cambridge"],
+    "curriculum_ids": [
+      "cambridge"
+    ],
     "school_type": "private",
-    "classes": { "from": "Playgroup", "to": "A-Level" },
-    "facilities": ["Learning resource center", "Science labs", "Transportation", "Cafeteria"],
+    "classes": {
+      "from": "Playgroup",
+      "to": "A-Level"
+    },
+    "facilities": [
+      "Learning resource center",
+      "Science labs",
+      "Transportation",
+      "Cafeteria"
+    ],
     "has_playground": null,
     "photos": [],
     "description": "Founded in 1987, Oxford International School is registered with Cambridge International Examinations and operates five campuses across Dhaka (Dhanmondi, Gulshan, Uttara, Banasree, and Old Dhaka), offering Playgroup through A-Levels.",
+    "admission": {
+      "process": "Offline route: collect and submit the Admission Form with required documents (photos, birth certificate, previous report card/transfer letter, parents' NID/passport) at any campus; then take an Admission Test (oral assessment/interview for Playgroup & Nursery; written Bengali/English/Maths for KG1-Grade 8; subject-based test for Grade 9; AS Level based on O Level/SSC result); on success, pay the Admission Fee via invoice. An online application is also available.",
+      "start_month": "Not stated as a single fixed month; regular academic year runs July-June with an additional January intake for foreign/transferring students",
+      "age_or_class_requirement": "Playgroup: age 3+",
+      "admission_fee": "Amount not published on the website; paid once at admission only (no yearly re-admission fee)",
+      "tuition_fee": "Amount not published; yearly tuition + admin fees split into 6 equal bi-monthly installments. Merit scholarship of up to 75% on tuition available based on O Level results",
+      "other_fees": "Books & Copies charge added to Installment-1 invoice; separate School Uniform tailoring charge",
+      "source": [
+        "https://ois.edu.bd/admission-procedure/",
+        "https://ois.edu.bd/admission-requirements/",
+        "https://ois.edu.bd/faq-admission/",
+        "https://ois.edu.bd/wp-content/uploads/2023/09/OIS-Prospectus.pdf"
+      ]
+    },
     "source": [
       "https://ois.edu.bd/",
       "https://ois.edu.bd/dhanmondi-campus-oxford-international-school-dhaka/",
@@ -893,13 +1408,30 @@
     "phone": "+880 1713-486819",
     "email": "admission@ausisdhaka.edu.bd",
     "medium_id": "english-medium",
-    "curriculum_ids": ["ib"],
+    "curriculum_ids": [
+      "ib"
+    ],
     "school_type": "private",
-    "classes": { "from": null, "to": null },
+    "classes": {
+      "from": null,
+      "to": null
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Australian International School, Dhaka (AUSIS) is an IB World School in Khilkhet offering the full IB continuum (PYP, MYP, DP) as well as the Western Australian Certificate of Education (WACE).",
+    "admission": {
+      "process": "The fee-structure page references an Admission Test Fee charged at application submission and an Admission Fee charged at enrollment, implying an entrance test; a full step-by-step process was not found on the accessible pages",
+      "start_month": null,
+      "age_or_class_requirement": null,
+      "admission_fee": "Per official 'Fees & Admission Policy 2026-2027' (effective 3 Feb 2026): Admission Processing Fee (non-refundable) BDT 2,000; Admission Fee (non-refundable) BDT 250,000; Security Money (refundable) BDT 75,000",
+      "tuition_fee": "Termly (4 terms/year), 2026-2027: PYP Early Childhood BDT 102,000/term (408,000/yr) up through IBDP Year 12 385,000/term (1,540,000/yr); WACE Year 11-12 335,000/term (1,340,000/yr). Full range spans Foundation through MYP/IBDP levels.",
+      "other_fees": "Transport Fee BDT 40,000/term. Discounts: 5% for full-year payment by 31 Jul 2026; 15% sibling discount (1st sibling) and 25% (2nd+ sibling) on term fees.",
+      "source": [
+        "https://ausisdhaka.edu.bd/admission/fee-structure/",
+        "https://ausisdhaka.edu.bd/wp-content/uploads/2026/03/Fees-policy-2026-27.pdf"
+      ]
+    },
     "source": [
       "https://ausisdhaka.edu.bd/",
       "https://www.ibo.org/en/school/051422",
@@ -920,13 +1452,35 @@
     "phone": "+880-2-55087116",
     "email": "info@bitschool.edu.bd",
     "medium_id": "english-medium",
-    "curriculum_ids": ["cambridge", "edexcel"],
+    "curriculum_ids": [
+      "cambridge",
+      "edexcel"
+    ],
     "school_type": "private",
-    "classes": { "from": "PG", "to": "XII" },
-    "facilities": ["Football and basketball fields", "Science labs"],
+    "classes": {
+      "from": "PG",
+      "to": "XII"
+    },
+    "facilities": [
+      "Football and basketball fields",
+      "Science labs"
+    ],
     "has_playground": true,
     "photos": [],
     "description": "Established in 1983, Bangladesh International Tutorial (BIT) operates campuses in Uttara and Gulshan-2, following the Edexcel and Cambridge curricula and serving as an official British Council IGCSE and IAL examination venue.",
+    "admission": {
+      "process": "Download the Admission Query Form and Admission Form from the website and email to admission@bitschool.edu.bd, or submit a hard copy at the Uttara or Gulshan Senior School office",
+      "start_month": null,
+      "age_or_class_requirement": "School serves classes PG through XII; no specific per-class age figures published",
+      "admission_fee": "Exact amount not published on the website; the site currently advertises a '50% waiver in admission fee' promotion",
+      "tuition_fee": "Not published; billed over six fiscal terms of 2 months each per year",
+      "other_fees": "One-time security deposit collected, refunded on withdrawal if all dues are cleared and one month's written notice given",
+      "source": [
+        "https://bitschool.edu.bd/application-process/",
+        "https://bitschool.edu.bd/fees-structure/",
+        "https://bitschool.edu.bd/payment-of-fees/"
+      ]
+    },
     "source": [
       "https://bitschool.edu.bd/ios/",
       "https://en.wikipedia.org/wiki/Bangladesh_International_Tutorial",
@@ -947,13 +1501,33 @@
     "phone": "01711152149",
     "email": null,
     "medium_id": "english-medium",
-    "curriculum_ids": ["cambridge", "edexcel"],
+    "curriculum_ids": [
+      "cambridge",
+      "edexcel"
+    ],
     "school_type": "private",
-    "classes": { "from": "Play Group", "to": "A-Level" },
+    "classes": {
+      "from": "Play Group",
+      "to": "A-Level"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Averroes International School in Mirpur-12 integrates the Pearson Edexcel and Cambridge British curricula with Islamic studies, including Hifzul Quran, from Play Group through GCE O-Level and A-Level.",
+    "admission": {
+      "process": "Six-step process: (1) submit Admission Application Form via school office or online portal, (2) admission test and interview, (3) parent orientation with the Admissions Committee, (4) official Admission Decision/offer, (5) Enrollment Confirmation after fee payment and document verification, (6) Orientation & Induction session",
+      "start_month": null,
+      "age_or_class_requirement": "Playgroup (age 3+) through A Level (ages 17-18); Hifz Programme for ages 9-11",
+      "admission_fee": null,
+      "tuition_fee": "Not published; billed monthly or term-wise, due within first 10 days of the billing month",
+      "other_fees": null,
+      "source": [
+        "https://averroes.edu.bd/admission/",
+        "https://averroes.edu.bd/entry-requirements/",
+        "https://averroes.edu.bd/admission-test/",
+        "https://averroes.edu.bd/payment-guidelines/"
+      ]
+    },
     "source": [
       "https://averroes.edu.bd/",
       "https://en.wikipedia.org/wiki/Averroes_International_School_Mirpur",
@@ -969,18 +1543,24 @@
     "area_id": "mirpur",
     "address": "265/1 West Shewrapara, Mirpur, Dhaka-1216",
     "google_maps_url": null,
-    "website": "https://www.east-westintlsc.com/",
+    "website": null,
     "facebook": "https://www.facebook.com/East-West-International-School-College-409144892811765",
     "phone": "+880-2-9002312",
     "email": "info@east-westintlsc.com",
     "medium_id": "english-medium",
-    "curriculum_ids": ["edexcel"],
+    "curriculum_ids": [
+      "edexcel"
+    ],
     "school_type": "private",
-    "classes": { "from": "Playgroup", "to": "A-Level" },
+    "classes": {
+      "from": "Playgroup",
+      "to": "A-Level"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
-    "description": "Established in 1995 in Shewrapara, Mirpur, East-West International School & College is a non-profit English-medium school offering the Pearson Edexcel curriculum from Playgroup to A-Levels, with curriculum approval from the Bangladesh Ministry of Education.",
+    "description": "Established in 1995 in Shewrapara, Mirpur, East-West International School & College is a non-profit English-medium school offering the Pearson Edexcel curriculum from Playgroup to A-Levels, with curriculum approval from the Bangladesh Ministry of Education. Note: the school's official domain (east-westintlsc.com) appears to have been compromised/hijacked as of 2026-08-12 and now serves unrelated content — the link has been removed pending re-verification.",
+    "admission": null,
     "source": [
       "https://www.east-westintlsc.com/",
       "https://east-westintlsc.com/contact-us",
@@ -1001,13 +1581,38 @@
     "phone": "01709933013",
     "email": "schooladmin@sjwschool.org",
     "medium_id": "english-medium",
-    "curriculum_ids": ["edexcel", "cambridge"],
+    "curriculum_ids": [
+      "edexcel",
+      "cambridge"
+    ],
     "school_type": "private",
-    "classes": { "from": "Playgroup", "to": "A-Level" },
-    "facilities": ["Library", "Science labs", "Computer labs", "Music program", "Sports facilities"],
+    "classes": {
+      "from": "Playgroup",
+      "to": "A-Level"
+    },
+    "facilities": [
+      "Library",
+      "Science labs",
+      "Computer labs",
+      "Music program",
+      "Sports facilities"
+    ],
     "has_playground": null,
     "photos": [],
     "description": "Founded in 1995, Sir John Wilson School (SJWS) is a private English-medium school located at United City, Satarkul (near Badda), Dhaka, primarily following the Pearson Edexcel curriculum with select subjects offered through Cambridge International for O-Level.",
+    "admission": {
+      "process": "Complete a Student Assessment Application Form (SAAF) at the school office, pay a non-refundable assessment fee, receive an assessment date, complete the assessment (teacher evaluation or written test depending on age/class), receive a class placement recommendation, then begin classes at the first available opportunity",
+      "start_month": "Playgroup admission form collection begins in September each year (e.g., 1-15 September 2025 for the 2026-2027 academic year intake)",
+      "age_or_class_requirement": "Playgroup: 3 years old by July of the admission year; Nursery: 4 years old by July of the admission year",
+      "admission_fee": "Assessment/application fee: Tk 600 (non-refundable)",
+      "tuition_fee": null,
+      "other_fees": null,
+      "source": [
+        "http://www.sjwschool.org/academics-new/admission-policy",
+        "http://www.sjwschool.org/admission/playgroup-admission",
+        "https://connect.sjwschool.org/Notice/Details/1089"
+      ]
+    },
     "source": [
       "https://www.sjwschool.org/",
       "https://www.united.com.bd/our-concerns/sir-john-wilson-school-sjws/",
@@ -1028,13 +1633,36 @@
     "phone": "+8801715323827",
     "email": "willes_little@yahoo.com",
     "medium_id": "english-medium",
-    "curriculum_ids": ["edexcel", "national"],
+    "curriculum_ids": [
+      "edexcel",
+      "national"
+    ],
     "school_type": "private",
-    "classes": { "from": "Nursery", "to": "Grade 12 / A-Level" },
-    "facilities": ["119 classrooms", "Library", "Auditorium", "Science labs (Physics, Chemistry, ICT)"],
+    "classes": {
+      "from": "Nursery",
+      "to": "Grade 12 / A-Level"
+    },
+    "facilities": [
+      "119 classrooms",
+      "Library",
+      "Auditorium",
+      "Science labs (Physics, Chemistry, ICT)"
+    ],
     "has_playground": null,
     "photos": [],
     "description": "Founded in 1956 by Josephine Willes, Willes Little Flower School & College in Kakrail, Ramna is one of Dhaka's oldest English-medium institutions, offering both Bangla-medium/English-version National Curriculum classes and a Pearson Edexcel stream leading to O-Levels and A-Levels.",
+    "admission": {
+      "process": "Admission is handled through two online portals linked from the official site: the school's own institutional online admission system, and the government MOUSHI/GSA Teletalk portal (gsa.teletalk.com.bd) used for the lottery-based admission process. Circular content on the official site is published as scanned image/PDF notices, so specific dates and fee amounts could not be extracted.",
+      "start_month": null,
+      "age_or_class_requirement": null,
+      "admission_fee": null,
+      "tuition_fee": null,
+      "other_fees": null,
+      "source": [
+        "https://wlfsc.edu.bd/admission/",
+        "https://wlfsc.edu.bd/"
+      ]
+    },
     "source": [
       "https://wlfsc.edu.bd/",
       "https://en.wikipedia.org/wiki/Willes_Little_Flower_School",
@@ -1055,13 +1683,31 @@
     "phone": null,
     "email": null,
     "medium_id": "bangla-medium",
-    "curriculum_ids": ["national"],
+    "curriculum_ids": [
+      "national"
+    ],
     "school_type": "private",
-    "classes": { "from": "KG", "to": "12" },
-    "facilities": ["library"],
+    "classes": {
+      "from": "KG",
+      "to": "12"
+    },
+    "facilities": [
+      "library"
+    ],
     "has_playground": null,
     "photos": [],
     "description": "Udayan Uchcha Madhyamik Bidyalaya is a private Bangla-medium school located on the University of Dhaka campus, founded in 1955 as an English preparatory school and converted to a Bangla-medium institution in 1972. It offers education from kindergarten through grade XII and is affiliated with the Dhaka Education Board.",
+    "admission": {
+      "process": "Apply online through the school's website (Admission menu > Apply Online), which links to an external application portal (admission.studentsheba.com).",
+      "start_month": null,
+      "age_or_class_requirement": null,
+      "admission_fee": null,
+      "tuition_fee": null,
+      "other_fees": null,
+      "source": [
+        "https://udayan.edu.bd/"
+      ]
+    },
     "source": [
       "https://en.banglapedia.org/index.php/Udayan_Uchcha_Madhyamik_Bidyalaya",
       "https://en.wikipedia.org/wiki/Udayan_Higher_Secondary_School",
@@ -1083,13 +1729,32 @@
     "phone": "02-18310177",
     "email": "iscmbd@gmail.com",
     "medium_id": "bangla-medium",
-    "curriculum_ids": ["national"],
+    "curriculum_ids": [
+      "national"
+    ],
     "school_type": "private",
-    "classes": { "from": "1", "to": "12" },
-    "facilities": ["playground"],
+    "classes": {
+      "from": "1",
+      "to": "12"
+    },
+    "facilities": [
+      "playground"
+    ],
     "has_playground": true,
     "photos": [],
     "description": "Ideal School and College, Motijheel is a private co-educational institution founded in 1965 (EIIN 108277) with campuses at Motijheel, Banasree and Mugda. Most sections run a Bangla-version day shift, while at least one campus also runs a morning-shift English Version stream under the national curriculum.",
+    "admission": {
+      "process": "Online application; admission decided by digital lottery, in line with the Directorate of Secondary and Higher Education's (DSHE) Non-Government School Admission Policy for classes 1-9.",
+      "start_month": "November (the school's 'Admission Notice -2026' is dated/published Nov 17, 2025 on the official site)",
+      "age_or_class_requirement": null,
+      "admission_fee": null,
+      "tuition_fee": null,
+      "other_fees": null,
+      "source": [
+        "https://iscm.edu.bd/notice/admission-notice-2026",
+        "https://iscm.edu.bd/admission"
+      ]
+    },
     "source": [
       "https://iscm.edu.bd/",
       "https://deb108277.dhakaeducationboard.gov.bd/index.php/content/manpower",
@@ -1110,13 +1775,33 @@
     "phone": "02-9836440",
     "email": "info@bafsd.edu.bd",
     "medium_id": "bangla-medium",
-    "curriculum_ids": ["national"],
+    "curriculum_ids": [
+      "national"
+    ],
     "school_type": "semi-government",
-    "classes": { "from": "KG", "to": "12" },
-    "facilities": ["playground", "hockey field"],
+    "classes": {
+      "from": "KG",
+      "to": "12"
+    },
+    "facilities": [
+      "playground",
+      "hockey field"
+    ],
     "has_playground": true,
     "photos": [],
     "description": "BAF Shaheen College Dhaka is a co-educational school and college established and managed by the Bangladesh Air Force in 1960, serving KG through grade 12 at Dhaka Cantonment. It follows the National Curriculum of Bangladesh, primarily in Bengali, and also runs an English version stream.",
+    "admission": {
+      "process": "Online application via the college's own website (bafsd.edu.bd, KG Admission corner) - run by Bangladesh Air Force, separate from the general gsa.teletalk system for this cycle. Applies to KG (Children's) class admission for Morning and Day branches, Bangla and English versions, with lottery-based selection.",
+      "start_month": "Applications accepted until 22 November 2025 for the 2026 academic-year KG class intake",
+      "age_or_class_requirement": "KG class candidates must be between 5 and 6 years of age as of 1 January 2026",
+      "admission_fee": null,
+      "tuition_fee": null,
+      "other_fees": "Required documents noted: a recent passport-size color photograph and an online-verified copy of the applicant's birth certificate",
+      "source": [
+        "https://www.bafsd.edu.bd/",
+        "https://bafsd.edu.bd/admissionview"
+      ]
+    },
     "source": [
       "https://en.wikipedia.org/wiki/BAF_Shaheen_College_Dhaka",
       "https://bafsd.edu.bd/page/contact",
@@ -1137,13 +1822,31 @@
     "phone": null,
     "email": "Monipur1969@yahoo.com",
     "medium_id": "bangla-medium",
-    "curriculum_ids": ["national"],
+    "curriculum_ids": [
+      "national"
+    ],
     "school_type": "private",
-    "classes": { "from": "1", "to": "12" },
-    "facilities": ["playground"],
+    "classes": {
+      "from": "1",
+      "to": "12"
+    },
+    "facilities": [
+      "playground"
+    ],
     "has_playground": true,
     "photos": [],
     "description": "Monipur Uchcha Vidyalaya and College (also known as Monipur High School and College) is a private, co-educational institution in Mirpur founded in 1969, with multiple branches including Rupnagar, Kafrul and Shewrapara. It offers classes I through XII under the NCTB national curriculum, primarily in Bangla with some English-medium instruction.",
+    "admission": {
+      "process": "Online admission via the official school website, which has dedicated 'Online Admission', 'Admission Circular', and 'How to Apply' sections.",
+      "start_month": null,
+      "age_or_class_requirement": null,
+      "admission_fee": null,
+      "tuition_fee": null,
+      "other_fees": null,
+      "source": [
+        "https://mubc.edu.bd/notice/online-admission"
+      ]
+    },
     "source": [
       "https://en.wikipedia.org/wiki/Monipur_High_School_and_College",
       "https://mubc.edu.bd/",
@@ -1164,13 +1867,30 @@
     "phone": null,
     "email": null,
     "medium_id": "english-version",
-    "curriculum_ids": ["national"],
+    "curriculum_ids": [
+      "national"
+    ],
     "school_type": "semi-government",
-    "classes": { "from": "6", "to": "12" },
+    "classes": {
+      "from": "6",
+      "to": "12"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "RAJUK Uttara Model College (RUMC) is a government-established, autonomous co-educational school and college in Uttara, founded in 1994 on land provided by RAJUK. It teaches grades 6 to 12 under the national curriculum in both a Bangla Version and a widely known English Version stream.",
+    "admission": {
+      "process": "Online application via the college's own website (rajukcollege.edu.bd), covering Class 6, 7, 8 and Class 9 separately; RUMC states it will not hold a traditional admission test for initial selection and instead uses a lottery system.",
+      "start_month": "For the 2026 academic year: Class 6/7/8 application window 21 November - 5 December 2025; Class 9 application window 25 November - 8 December 2025",
+      "age_or_class_requirement": "Admission limited to Class 6 and Class 9 intakes (Class 7/8 fill vacant seats in the same cycle)",
+      "admission_fee": "Online application fee reported as BDT 200 (application form charge) + BDT 25 (admission administration/online charge) = BDT 225 total, payable via bKash, for the 2026 academic-year cycle",
+      "tuition_fee": null,
+      "other_fees": null,
+      "source": [
+        "https://rajukcollege.edu.bd/notice_categories/admission-notice/",
+        "https://rajukcollege.edu.bd/"
+      ]
+    },
     "source": [
       "https://en.wikipedia.org/wiki/RAJUK_Uttara_Model_College",
       "https://rajukcollege.edu.bd/about/",
@@ -1191,13 +1911,21 @@
     "phone": "02-48119743",
     "email": null,
     "medium_id": "english-version",
-    "curriculum_ids": ["national"],
+    "curriculum_ids": [
+      "national"
+    ],
     "school_type": "private",
-    "classes": { "from": "1", "to": "10" },
-    "facilities": ["library"],
+    "classes": {
+      "from": "1",
+      "to": "10"
+    },
+    "facilities": [
+      "library"
+    ],
     "has_playground": null,
     "photos": [],
     "description": "Holy Cross Girls' High School is a private Catholic girls' school in Tejgaon founded in 1951 by Sister Augustine Marie, CSC, teaching classes 1 through 10 under the NCTB national curriculum. The school runs both a Bangla version and an English version section.",
+    "admission": null,
     "source": [
       "https://holycrossgirlshighschool.com/",
       "https://en.wikipedia.org/wiki/Holy_Cross_Girls%27_High_School_(Dhaka)",
@@ -1218,13 +1946,30 @@
     "phone": "02-222260621",
     "email": "office@bisc.com.bd",
     "medium_id": "english-version",
-    "curriculum_ids": ["national"],
+    "curriculum_ids": [
+      "national"
+    ],
     "school_type": "semi-government",
-    "classes": { "from": "Nursery", "to": "12" },
+    "classes": {
+      "from": "Nursery",
+      "to": "12"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Bangladesh International School & College (BISC) is a school in Mohakhali DOHS managed by Bangladesh Army Headquarters, founded in 1995. Alongside an English Medium (A-Level) stream, it has run an English Version track under the national curriculum, preparing students for SSC and HSC, since 2006.",
+    "admission": {
+      "process": "Applications submitted via the school's Admission Form (bisc.com.bd/admission-form) and Prospectus; the site also references a separate fee-payment portal (bisc.shurjoems.com).",
+      "start_month": null,
+      "age_or_class_requirement": "At time of research the official site listed a current circular 'Admissions Open - Nursery, KG & Std. I' (no year/dates given on the page).",
+      "admission_fee": null,
+      "tuition_fee": null,
+      "other_fees": null,
+      "source": [
+        "https://bisc.com.bd/admission/",
+        "https://bisc.com.bd/admission-form/"
+      ]
+    },
     "source": [
       "https://bisc.com.bd/",
       "https://en.wikipedia.org/wiki/Bangladesh_International_School_%26_College",
@@ -1245,13 +1990,19 @@
     "phone": "0255000681",
     "email": "kakolihs@gmail.com",
     "medium_id": null,
-    "curriculum_ids": ["national"],
+    "curriculum_ids": [
+      "national"
+    ],
     "school_type": null,
-    "classes": { "from": null, "to": null },
+    "classes": {
+      "from": null,
+      "to": null
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Kakoli High School & College is a school and college on Satmasjid Road, Dhanmondi, established around 1972, offering education under the Dhaka Education Board leading to SSC and HSC.",
+    "admission": null,
     "source": [
       "https://kakolihsc.edu.bd/welcome",
       "https://deb107963.dhakaeducationboard.gov.bd/"
@@ -1271,13 +2022,30 @@
     "phone": null,
     "email": "uttaraschool1985@gmail.com",
     "medium_id": "bangla-medium",
-    "curriculum_ids": ["national"],
+    "curriculum_ids": [
+      "national"
+    ],
     "school_type": "private",
-    "classes": { "from": "1", "to": "12" },
+    "classes": {
+      "from": "1",
+      "to": "12"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Uttara High School & College is a private, MPO-listed school in Sector 7, Uttara, established on 1 January 1985, teaching classes 1-10 in the school section and 11-12 in the college section (added 2009) across Humanities, Business Studies and Science.",
+    "admission": {
+      "process": "Online application form on the official website; the school posts separate admission notices for classes I-IX and for class XI.",
+      "start_month": "November 2025 (the school's Class 1-9 admission notice for the 2026 academic year is dated Nov 26, 2025)",
+      "age_or_class_requirement": "This notice covers Classes I-IX (Class XI has a separate admission process/page).",
+      "admission_fee": null,
+      "tuition_fee": null,
+      "other_fees": null,
+      "source": [
+        "https://uhsc.edu.bd/Information.html",
+        "https://uhsc.edu.bd/Online_Admission.html"
+      ]
+    },
     "source": [
       "https://uhsc.edu.bd/Our_History.html",
       "https://uhsc.edu.bd/"
@@ -1297,13 +2065,30 @@
     "phone": "88-02-58312125",
     "email": "gispahani@yahoo.com",
     "medium_id": "bangla-medium",
-    "curriculum_ids": ["national"],
+    "curriculum_ids": [
+      "national"
+    ],
     "school_type": "private",
-    "classes": { "from": null, "to": "12" },
+    "classes": {
+      "from": null,
+      "to": "12"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Ispahani Girls' School and College is an all-girls institution in Moghbazar, Ramna, founded in 1973 with a college section added in 1990, teaching Humanities, Science and Business Studies under Dhaka Education Board in Bangla medium.",
+    "admission": {
+      "process": "Online admission and fee payment via the school's website ('Online Admission' and 'Fees Payment' sections); Class XI admission is handled separately via the government's xiclassadmission.gov.bd portal.",
+      "start_month": null,
+      "age_or_class_requirement": null,
+      "admission_fee": null,
+      "tuition_fee": null,
+      "other_fees": null,
+      "source": [
+        "https://igsc.edu.bd/notice-board",
+        "https://igsc.edu.bd/notice-board/2025-2026-sikshabrshe-ekads-srenite-vrti-bijngpti"
+      ]
+    },
     "source": [
       "https://igsc.edu.bd/",
       "https://deb108360.dhakaeducationboard.gov.bd/"
@@ -1323,13 +2108,31 @@
     "phone": "+8801727343088",
     "email": "info@sunbeam.com",
     "medium_id": "english-medium",
-    "curriculum_ids": ["edexcel"],
+    "curriculum_ids": [
+      "edexcel"
+    ],
     "school_type": "private",
-    "classes": { "from": "Playgroup", "to": "Grade 12" },
+    "classes": {
+      "from": "Playgroup",
+      "to": "Grade 12"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Sunbeams School is a private English-medium school with its main Uttara campus offering Playgroup to Class 12, following the British curriculum leading to IGCSE O-Level (Edexcel) and IAL A-Level examinations.",
+    "admission": {
+      "process": "No formal/official application form for Playgroup; parents submit a letter of interest, a recent passport-size photo, parental resumes, two references, and a family photo. The school then contacts shortlisted applicants for interviews. Admission is at the sole discretion of the school. Other grade levels have no regular annual admissions (limited seats only via transfers out)",
+      "start_month": "Playgroup 2027-2028 application window: 18 May 2026 - 31 August 2026",
+      "age_or_class_requirement": "Playgroup: 3+ years old",
+      "admission_fee": null,
+      "tuition_fee": null,
+      "other_fees": null,
+      "source": [
+        "https://sunbeams.edu.bd/admission/",
+        "https://sunbeams.edu.bd/playgroup-admission-2027-2028/",
+        "https://sunbeams.edu.bd/admission-fees/"
+      ]
+    },
     "source": [
       "https://sunbeams.edu.bd/",
       "https://sunbeams.edu.bd/uttara-campus/"
@@ -1349,13 +2152,19 @@
     "phone": null,
     "email": null,
     "medium_id": "bangla-medium",
-    "curriculum_ids": ["national"],
+    "curriculum_ids": [
+      "national"
+    ],
     "school_type": null,
-    "classes": { "from": null, "to": null },
+    "classes": {
+      "from": null,
+      "to": null
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Banani Bidyaniketan School and College is a Bangla-medium school and college on Road 23/A, Banani, Dhaka, established in 1972.",
+    "admission": null,
     "source": [
       "https://en.wikipedia.org/wiki/Banani_Bidyaniketan_School_and_College",
       "https://www.bbnsc.edu.bd"
@@ -1375,13 +2184,30 @@
     "phone": null,
     "email": null,
     "medium_id": "english-medium",
-    "curriculum_ids": ["ib"],
+    "curriculum_ids": [
+      "ib"
+    ],
     "school_type": "private",
-    "classes": { "from": "Pre-Kindergarten", "to": "Grade 12" },
+    "classes": {
+      "from": "Pre-Kindergarten",
+      "to": "Grade 12"
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "American International School Dhaka (AISD), founded in 1972, is a not-for-profit, independent, co-educational day school in Baridhara serving Pre-Kindergarten through Grade 12, and is listed among International Baccalaureate schools in Bangladesh.",
+    "admission": {
+      "process": "Three steps: (1) submit an online application, upload required documents (transcripts, teacher recommendations, health records) and pay a US$350 non-refundable application fee; (2) placement assessments for Pre-K3-Grade 10 (virtual MAP testing, writing sample, interview); (3) admissions committee reviews the complete file and notifies parents by email.",
+      "start_month": "Not stated as a fixed month; rolling admissions, with confirmation of receipt emailed within 3 working days of application",
+      "age_or_class_requirement": "Not numerically detailed; school states it follows an age/grade policy to place students by age and ability",
+      "admission_fee": "Application Fee (new students): US$350, non-refundable. Seat Deposit (new students): US$3,000, non-refundable, credited to first invoice. Seat Deposit (continuing/re-enrolling students): US$2,000",
+      "tuition_fee": "Annual tuition, School Year 2026-27: Pre-K3-Pre-K4 US$17,500/yr; KG-Grade 5 US$32,300/yr; Grades 6-8 US$35,300/yr; Grades 9-12 US$38,700/yr",
+      "other_fees": "Annual Development Fee (new students entering Grades 1-12): US$1,000, non-refundable. New-student Capital Fee (Pre-K entrants): total US$17,500, staged by entry year. Late fee: US$200 per 15-day period of delay after due date.",
+      "source": [
+        "https://www.aisdhaka.org/admissions/tuition-fees",
+        "https://www.aisdhaka.org/admissions/admission-process"
+      ]
+    },
     "source": [
       "https://en.wikipedia.org/wiki/American_International_School_Dhaka",
       "https://www.aisdhaka.org"
@@ -1403,11 +2229,26 @@
     "medium_id": "english-medium",
     "curriculum_ids": [],
     "school_type": "private",
-    "classes": { "from": null, "to": null },
+    "classes": {
+      "from": null,
+      "to": null
+    },
     "facilities": [],
     "has_playground": null,
     "photos": [],
     "description": "Little Master International School is a private English-medium school in Wari, Old Dhaka, that opened in July 2011.",
+    "admission": {
+      "process": "Pre-School/Early Years: submit birth certificate and previous school records, brief interview/assessment with the school's assessment panel, then a short introduction meeting with the Principal. Grades 1-8: submit 2 years of academic transcripts, sit an academic assessment, brief interview with the Principal; on success, purchase the admission form from the front desk",
+      "start_month": "Admission office is open year-round; applications accepted subject to seat availability, no fixed start month stated",
+      "age_or_class_requirement": "Pre-School/Early Years: ages 2.5 to 5 years. No specific age range published for Grades 1-8",
+      "admission_fee": null,
+      "tuition_fee": "Amount not published; fees stated to be in Taka, payable before joining and then prior to each month, plus 7.5% VAT where applicable. All fees are non-refundable and non-transferable",
+      "other_fees": "Tuition fee is stated to cover cost of instruction, facility usage, physical education, classroom materials/stationery, and co-curricular activities",
+      "source": [
+        "https://lmischool.net/how-to-apply/",
+        "https://lmischool.net/fees-policy/"
+      ]
+    },
     "source": [
       "https://lmischool.net/",
       "https://lmischool.net/about-us/"
