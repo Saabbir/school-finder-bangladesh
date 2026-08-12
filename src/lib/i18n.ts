@@ -9,6 +9,7 @@ export function isLocale(value: string): value is Locale {
 
 export interface Dictionary {
   siteName: string;
+  home_label: string;
   nav: {
     schools: string;
     guides: string;
@@ -73,6 +74,7 @@ export interface Dictionary {
     admissionSource: string;
     verified: string;
     sources: string;
+    profileCompleteness: string;
   };
   areaPage: {
     backHome: string;
@@ -90,6 +92,7 @@ export interface Dictionary {
 export const dictionaries: Record<Locale, Dictionary> = {
   en: {
     siteName: "School Finder Bangladesh",
+    home_label: "Home",
     nav: {
       schools: "Browse Schools",
       guides: "Guides",
@@ -156,6 +159,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       admissionSource: "Admission info verified from",
       verified: "Verified",
       sources: "Sources",
+      profileCompleteness: "Profile completeness (based on how much verified info is on file)",
     },
     areaPage: {
       backHome: "← Back home",
@@ -171,6 +175,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
   },
   bn: {
     siteName: "স্কুল ফাইন্ডার বাংলাদেশ",
+    home_label: "হোম",
     nav: {
       schools: "স্কুল খুঁজুন",
       guides: "গাইড",
@@ -237,6 +242,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       admissionSource: "ভর্তি তথ্যের উৎস",
       verified: "যাচাইকৃত",
       sources: "সূত্র",
+      profileCompleteness: "প্রোফাইল সম্পূর্ণতা (কত যাচাইকৃত তথ্য আমাদের কাছে আছে তার ভিত্তিতে)",
     },
     areaPage: {
       backHome: "← হোমে ফিরে যান",

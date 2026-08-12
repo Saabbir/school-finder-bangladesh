@@ -19,14 +19,17 @@ export function LanguageSwitcher({ locale, locales }: { locale: Locale; locales:
   const pathname = usePathname();
 
   return (
-    <div className="flex items-center gap-1 text-sm">
+    <div className="flex items-center gap-1.5 text-sm">
       {locales.map((l, i) => (
-        <span key={l} className="flex items-center gap-1">
-          {i > 0 && <span className="text-black/30 dark:text-white/30">|</span>}
+        <span key={l} className="flex items-center gap-1.5">
+          {i > 0 && <span className="text-foreground/25">|</span>}
           {l === locale ? (
-            <span className="font-medium">{LABELS[l]}</span>
+            <span className="font-bold text-brand">{LABELS[l]}</span>
           ) : (
-            <Link href={withLocale(pathname, l)} className="text-black/60 hover:underline dark:text-white/60">
+            <Link
+              href={withLocale(pathname, l)}
+              className="font-semibold text-foreground/55 hover:text-brand hover:underline"
+            >
               {LABELS[l]}
             </Link>
           )}

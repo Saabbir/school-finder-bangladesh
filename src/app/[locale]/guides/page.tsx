@@ -1,5 +1,7 @@
 import { notFound } from "next/navigation";
-import { isLocale, locales } from "@/lib/i18n";
+import { getDictionary, isLocale, locales, type Locale } from "@/lib/i18n";
+import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
+import { Callout } from "@/components/ui/Callout";
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
@@ -81,6 +83,7 @@ const DOCUMENTS_BN = [
 export default async function GuidesPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
+  const dict = getDictionary(locale as Locale);
   const isBn = locale === "bn";
 
   const backgroundGuides = isBn ? BACKGROUND_GUIDES_BN : BACKGROUND_GUIDES_EN;
@@ -88,39 +91,50 @@ export default async function GuidesPage({ params }: { params: Promise<{ locale:
   const documents = isBn ? DOCUMENTS_BN : DOCUMENTS_EN;
 
   return (
-    <main className="mx-auto w-full max-w-3xl flex-1 px-4 py-12">
-      <h1 className="text-2xl font-semibold tracking-tight">
+    <main className="mx-auto w-full max-w-4xl flex-1 px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
+      <Breadcrumbs
+        items={[
+          { label: dict.home_label, href: `/${locale}` },
+          { label: isBn ? "শিক্ষা গাইড" : "Education Guides" },
+        ]}
+      />
+      <h1 className="mt-4 text-3xl font-black tracking-tight text-foreground sm:text-4xl dark:neon-text">
         {isBn ? "শিক্ষা গাইড" : "Education Guides"}
       </h1>
-      <p className="mt-1 text-sm text-black/60 dark:text-white/60">
+      <p className="mt-3 text-lg text-foreground/65">
         {isBn
           ? "স্কুলের পরিভাষা সম্পর্কে প্রেক্ষাপট, এবং ঢাকায় ভর্তি প্রক্রিয়া কীভাবে কাজ করে তার একটি ব্যবহারিক গাইড।"
           : "Background on school terminology, plus a practical walkthrough of how admission works in Dhaka."}
       </p>
 
-      <div className="mt-8 space-y-8">
+      <div className="mt-10 space-y-12">
         {backgroundGuides.map((guide) => (
           <section key={guide.title}>
-            <h2 className="text-lg font-semibold">{guide.title}</h2>
-            <p className="mt-2 text-sm leading-relaxed text-black/70 dark:text-white/70">
-              {guide.body}
-            </p>
+            <h2 className="text-xl font-extrabold text-foreground sm:text-2xl">{guide.title}</h2>
+            <p className="mt-3 text-base leading-relaxed text-foreground/75">{guide.body}</p>
           </section>
         ))}
 
         <section>
-          <h2 className="text-lg font-semibold">
+          <h2 className="text-xl font-extrabold text-foreground sm:text-2xl">
             {isBn ? "ভর্তি প্রক্রিয়া কীভাবে কাজ করে: ধাপে ধাপে গাইড" : "How admission works: a step-by-step guide"}
           </h2>
-          <p className="mt-2 text-sm leading-relaxed text-black/70 dark:text-white/70">
+          <p className="mt-3 text-base leading-relaxed text-foreground/75">
             {isBn
               ? "স্কুলের ধরনের ওপর নির্ভর করে প্রক্রিয়া ভিন্ন হয়, তবে ঢাকার বেশিরভাগ অভিভাবকের জন্য মোটামুটি একই কাঠামো অনুসরণ করে:"
               : "The process differs depending on the type of school, but broadly follows the same shape for most parents in Dhaka:"}
           </p>
+          <div className="mt-4">
+            <Callout tone="info" title={isBn ? "মূল কথা" : "Key takeaway"}>
+              {isBn
+                ? "সরকারি ও বেশিরভাগ এমপিওভুক্ত স্কুল একটি কেন্দ্রীয় অনলাইন লটারিতে ভর্তি করে (কোনো পরীক্ষা নেই); বেসরকারি ইংরেজি মাধ্যম স্কুল ও মাদরাসা নিজস্ব ফরম, পরীক্ষা/সাক্ষাৎকার এবং সময়সূচি অনুসরণ করে।"
+                : "Government and most MPO-listed schools admit via a centralized online lottery (no test); private English-medium schools and madrasahs each run their own form, test/interview, and timeline."}
+            </Callout>
+          </div>
           {isBn ? (
-            <ol className="mt-3 list-decimal space-y-2 pl-5 text-sm leading-relaxed text-black/70 dark:text-white/70">
+            <ol className="mt-5 list-decimal space-y-3 pl-5 text-base leading-relaxed text-foreground/75 marker:font-bold marker:text-brand">
               <li>
-                <strong>স্কুল বাছাই করুন</strong> এলাকা, মাধ্যম ও পাঠ্যক্রম অনুযায়ী{" "}
+                <strong className="text-foreground">স্কুল বাছাই করুন</strong> এলাকা, মাধ্যম ও পাঠ্যক্রম অনুযায়ী{" "}
                 <a href={`/${locale}/schools`} className="underline">
                   ব্রাউজ পাতা
                 </a>{" "}
@@ -148,7 +162,7 @@ export default async function GuidesPage({ params }: { params: Promise<{ locale:
               </li>
             </ol>
           ) : (
-            <ol className="mt-3 list-decimal space-y-2 pl-5 text-sm leading-relaxed text-black/70 dark:text-white/70">
+            <ol className="mt-3 list-decimal space-y-3 pl-5 text-base leading-relaxed text-foreground/75 marker:font-bold marker:text-brand">
               <li>
                 <strong>Shortlist schools</strong> by area, medium, and curriculum using the{" "}
                 <a href={`/${locale}/schools`} className="underline">
@@ -204,37 +218,40 @@ export default async function GuidesPage({ params }: { params: Promise<{ locale:
         </section>
 
         <section>
-          <h2 className="text-lg font-semibold">
+          <h2 className="text-xl font-extrabold text-foreground sm:text-2xl">
             {isBn ? "বয়স ও শ্রেণি: আপনার সন্তানের জন্য কোনটি উপযুক্ত?" : "Age and class: what fits your child?"}
           </h2>
-          <p className="mt-2 text-sm leading-relaxed text-black/70 dark:text-white/70">
+          <p className="mt-2 text-base leading-relaxed text-foreground/75">
             {isBn
               ? "প্রথম শ্রেণি ও তদূর্ধ্বের জন্য, সরকার প্রতি বছর সার্কুলারের মাধ্যমে একটি সর্বনিম্ন বয়স নির্ধারণ করে, এবং প্রতিটি শ্রেণিতে তা এক বছর করে বাড়ে:"
               : "For Class 1 and above, the government sets a minimum age each year by circular, and it increases by one year per class:"}
           </p>
-          <div className="mt-3 overflow-x-auto">
-            <table className="w-full text-left text-sm">
+          <div className="mt-5 overflow-hidden overflow-x-auto rounded-2xl border-2 border-border-soft">
+            <table className="w-full text-left text-base">
               <thead>
-                <tr className="border-b border-black/10 dark:border-white/10">
-                  <th className="py-1.5 pr-4 font-medium text-black/60 dark:text-white/60">
+                <tr className="bg-surface-muted">
+                  <th className="px-4 py-3 font-bold text-foreground">
                     {isBn ? "শ্রেণি" : "Class"}
                   </th>
-                  <th className="py-1.5 font-medium text-black/60 dark:text-white/60">
+                  <th className="px-4 py-3 font-bold text-foreground">
                     {isBn ? "সাধারণ সর্বনিম্ন বয়স" : "Typical minimum age"}
                   </th>
                 </tr>
               </thead>
               <tbody>
-                {ageTable.map((row) => (
-                  <tr key={row.grade} className="border-b border-black/5 dark:border-white/5">
-                    <td className="py-1.5 pr-4">{row.grade}</td>
-                    <td className="py-1.5 text-black/70 dark:text-white/70">{row.age}</td>
+                {ageTable.map((row, i) => (
+                  <tr
+                    key={row.grade}
+                    className={`border-t border-border-soft ${i % 2 === 1 ? "bg-surface-muted/40" : ""}`}
+                  >
+                    <td className="px-4 py-3 font-semibold text-brand">{row.grade}</td>
+                    <td className="px-4 py-3 text-foreground/75">{row.age}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="mt-3 text-sm leading-relaxed text-black/70 dark:text-white/70">
+          <p className="mt-3 text-base leading-relaxed text-foreground/75">
             {isBn
               ? "এই টেবিলটি কেন্দ্রীয় লটারি সিস্টেমে ব্যবহৃত সরকারি ভর্তি নীতি প্রতিফলিত করে, এবং প্রায় প্রতি বছর সার্কুলারের মাধ্যমে সংশোধিত হয় — গত বছরের সীমার উপর নির্ভর না করে সবসময় বর্তমান বছরের সরকারি নোটিশ যাচাই করুন। প্রি-প্রাইমারি স্তরের (প্লে গ্রুপ, নার্সারি, কেজি/রিসেপশন) জন্য কোনো একক নির্দিষ্ট জাতীয় নিয়ম নেই — বেসরকারি স্কুলগুলো নিজস্ব সর্বনিম্ন বয়স নির্ধারণ করে, সাধারণত ৩ থেকে ৫ বছরের মধ্যে কোথাও, তাই প্রতিটি স্কুলের সাথে সরাসরি নিশ্চিত করুন (এই ডিরেক্টরিতে অনেক স্কুল তাদের বিস্তারিত পাতায় শ্রেণির পরিসর তালিকাভুক্ত করেছে)।"
               : "This table reflects the government admission policy used for the centralized lottery system, and is revised by circular most years — always check the current year&rsquo;s official notice rather than relying on last year&rsquo;s cutoff. For pre-primary levels (Play Group, Nursery, KG/Reception), there is no single fixed national rule — private schools set their own minimum ages, commonly somewhere in the 3-to-5-year range, so confirm directly with each school (many list their class range on their detail page in this directory)."}
@@ -242,15 +259,15 @@ export default async function GuidesPage({ params }: { params: Promise<{ locale:
         </section>
 
         <section>
-          <h2 className="text-lg font-semibold">
+          <h2 className="text-xl font-extrabold text-foreground sm:text-2xl">
             {isBn ? "যেসব কাগজপত্র প্রস্তুত রাখতে হবে" : "Documents to prepare"}
           </h2>
-          <p className="mt-2 text-sm leading-relaxed text-black/70 dark:text-white/70">
+          <p className="mt-2 text-base leading-relaxed text-foreground/75">
             {isBn
               ? "প্রয়োজনীয়তা স্কুলভেদে ভিন্ন হয়, তবে বেশিরভাগ স্কুল নিম্নলিখিতগুলোর কোনো না কোনো সমন্বয় চাইবে:"
               : "Requirements vary by school, but most will ask for some combination of:"}
           </p>
-          <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-black/70 dark:text-white/70">
+          <ul className="mt-4 list-disc space-y-2 pl-5 text-base leading-relaxed text-foreground/75 marker:text-brand">
             {documents.map((doc) => (
               <li key={doc}>{doc}</li>
             ))}
@@ -258,16 +275,16 @@ export default async function GuidesPage({ params }: { params: Promise<{ locale:
         </section>
 
         <section>
-          <h2 className="text-lg font-semibold">
+          <h2 className="text-xl font-extrabold text-foreground sm:text-2xl">
             {isBn ? "ফি সম্পর্কে বোঝা" : "Understanding the fees"}
           </h2>
-          <p className="mt-2 text-sm leading-relaxed text-black/70 dark:text-white/70">
+          <p className="mt-2 text-base leading-relaxed text-foreground/75">
             {isBn
               ? "ঢাকায় স্কুল ফি কাঠামো সাধারণত কয়েকটি ভিন্ন চার্জে বিভক্ত হয় — যেখানে একটি স্কুল এগুলো প্রকাশ করে, আমরা তা তাদের বিস্তারিত পাতায় তালিকাভুক্ত করি:"
               : "School fee structures in Dhaka commonly break down into a few distinct charges — where a school publishes these, we list them on its detail page:"}
           </p>
           {isBn ? (
-            <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-black/70 dark:text-white/70">
+            <ul className="mt-4 list-disc space-y-2 pl-5 text-base leading-relaxed text-foreground/75 marker:text-brand">
               <li>
                 <strong>ভর্তি/নিবন্ধন ফি</strong> — আসন নিশ্চিত হওয়ার সময় একবার পরিশোধযোগ্য চার্জ।
               </li>
@@ -282,7 +299,7 @@ export default async function GuidesPage({ params }: { params: Promise<{ locale:
               </li>
             </ul>
           ) : (
-            <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-black/70 dark:text-white/70">
+            <ul className="mt-4 list-disc space-y-2 pl-5 text-base leading-relaxed text-foreground/75 marker:text-brand">
               <li>
                 <strong>Admission/registration fee</strong> — a one-time charge paid when a seat
                 is confirmed.
@@ -301,7 +318,7 @@ export default async function GuidesPage({ params }: { params: Promise<{ locale:
               </li>
             </ul>
           )}
-          <p className="mt-3 text-sm leading-relaxed text-black/70 dark:text-white/70">
+          <p className="mt-3 text-base leading-relaxed text-foreground/75">
             {isBn
               ? "সরকারি ও এমপিওভুক্ত বাংলা মাধ্যম/ইংরেজি ভার্সন স্কুলগুলো সাধারণত বেসরকারি ইংরেজি মাধ্যম স্কুলের তুলনায় অনেক কম খরচের হয়, কারণ শিক্ষকদের বেতন সরকারি ভর্তুকিপ্রাপ্ত। বাজেট করার সময়, মাসিক টিউশনের পাশাপাশি ভর্তি ও সেশন ফি বিবেচনায় রাখুন, সাথে ইউনিফর্ম ও বইয়ের মতো একবারের খরচও।"
               : "Government and MPO-listed Bangla Medium/English Version schools are typically far less expensive than private English Medium schools, since teacher salaries are government-subsidized. When budgeting, factor in admission and session fees on top of monthly tuition, plus one-off costs like uniforms and books."}

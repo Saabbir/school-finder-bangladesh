@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
   getAreaById,
@@ -9,7 +8,12 @@ import {
 } from "@/lib/data";
 import { getGoogleMapsUrl } from "@/lib/filters";
 import { getDictionary, isLocale, locales, type Locale } from "@/lib/i18n";
+import { getCurriculumTone, getMediumTone, getSchoolTypeTone } from "@/lib/badgeTones";
+import { getVerifiedStars } from "@/lib/rating";
 import { Badge } from "@/components/ui/Badge";
+import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
+import { Callout } from "@/components/ui/Callout";
+import { Rating } from "@/components/ui/Rating";
 
 export function generateStaticParams() {
   const schools = getSchools();
@@ -34,6 +38,7 @@ export default async function SchoolDetailPage({
   const name = isBn ? school.name_bn : school.name;
   const description = isBn ? school.description_bn : school.description;
   const admissionText = isBn ? school.admission_bn : school.admission;
+  const stars = getVerifiedStars(school);
 
   const area = getAreaById(school.area_id);
   const medium = getMediumById(school.medium_id);
@@ -42,85 +47,105 @@ export default async function SchoolDetailPage({
     .filter((c) => c !== undefined);
 
   return (
-    <main className="mx-auto w-full max-w-3xl flex-1 px-4 py-12">
-      <Link
-        href={`/${locale}/schools`}
-        className="text-sm text-black/60 hover:underline dark:text-white/60"
-      >
-        {dict.schoolDetail.backToAll}
-      </Link>
+    <main className="mx-auto w-full max-w-4xl flex-1 px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
+      <Breadcrumbs
+        items={[
+          { label: dict.home_label, href: `/${locale}` },
+          { label: dict.nav.schools, href: `/${locale}/schools` },
+          { label: name },
+        ]}
+      />
 
-      <div className="mt-4 flex items-start justify-between gap-4">
+      <div className="mt-5 flex items-start justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-semibold tracking-tight">{name}</h1>
+          <h1 className="text-3xl leading-tight font-black tracking-tight text-foreground sm:text-4xl dark:neon-text">
+            {name}
+          </h1>
           {area && (
-            <p className="mt-1 text-black/60 dark:text-white/60">
+            <p className="mt-2 flex items-center gap-1.5 text-base font-medium text-foreground/60">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                className="h-4 w-4"
+                aria-hidden="true"
+              >
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
               {isBn ? area.name_bn : area.name}, {isBn ? "ঢাকা" : "Dhaka"}
             </p>
           )}
         </div>
       </div>
 
-      <div className="mt-4 flex flex-wrap gap-1.5">
-        {medium && <Badge>{isBn ? medium.name_bn : medium.name}</Badge>}
+      <div className="mt-5 flex flex-wrap items-center gap-2">
+        {medium && <Badge tone={getMediumTone(school.medium_id)}>{isBn ? medium.name_bn : medium.name}</Badge>}
         {curriculums.map((c) => (
-          <Badge key={c!.id}>{isBn ? c!.name_bn : c!.name}</Badge>
+          <Badge key={c!.id} tone={getCurriculumTone(c!.id)}>
+            {isBn ? c!.name_bn : c!.name}
+          </Badge>
         ))}
-        {school.school_type && <Badge>{dict.schoolType[school.school_type]}</Badge>}
+        {school.school_type && (
+          <Badge tone={getSchoolTypeTone(school.school_type)}>{dict.schoolType[school.school_type]}</Badge>
+        )}
+      </div>
+
+      <div className="mt-4">
+        <Rating value={stars} label={dict.schoolDetail.profileCompleteness} />
       </div>
 
       {description && (
-        <p className="mt-6 text-sm leading-relaxed text-black/80 dark:text-white/80">
-          {description}
-        </p>
+        <p className="mt-6 text-base leading-relaxed text-foreground/80">{description}</p>
       )}
 
-      <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2">
-        <section>
-          <h2 className="text-sm font-semibold text-black/60 dark:text-white/60">
+      <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2">
+        <section className="rounded-2xl border border-border-soft bg-surface p-5">
+          <h2 className="text-xs font-bold tracking-wider text-brand uppercase">
             {dict.schoolDetail.contact}
           </h2>
-          <dl className="mt-2 space-y-1.5 text-sm">
+          <dl className="mt-3 space-y-2 text-sm">
             {school.address && (
               <div>
-                <dt className="inline text-black/50 dark:text-white/50">
+                <dt className="inline font-semibold text-foreground/50">
                   {dict.schoolDetail.address}:{" "}
                 </dt>
-                <dd className="inline">{school.address}</dd>
+                <dd className="inline text-foreground/85">{school.address}</dd>
               </div>
             )}
             {school.phone && (
               <div>
-                <dt className="inline text-black/50 dark:text-white/50">
+                <dt className="inline font-semibold text-foreground/50">
                   {dict.schoolDetail.phone}:{" "}
                 </dt>
-                <dd className="inline">{school.phone}</dd>
+                <dd className="inline text-foreground/85">{school.phone}</dd>
               </div>
             )}
             {school.email && (
               <div>
-                <dt className="inline text-black/50 dark:text-white/50">
+                <dt className="inline font-semibold text-foreground/50">
                   {dict.schoolDetail.email}:{" "}
                 </dt>
-                <dd className="inline">{school.email}</dd>
+                <dd className="inline text-foreground/85">{school.email}</dd>
               </div>
             )}
           </dl>
         </section>
 
-        <section>
-          <h2 className="text-sm font-semibold text-black/60 dark:text-white/60">
+        <section className="rounded-2xl border border-border-soft bg-surface p-5">
+          <h2 className="text-xs font-bold tracking-wider text-brand uppercase">
             {dict.schoolDetail.links}
           </h2>
-          <ul className="mt-2 space-y-1.5 text-sm">
+          <ul className="mt-3 space-y-2 text-sm">
             <li>
               <a
                 href={getGoogleMapsUrl(school)}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hover:underline"
+                className="font-semibold text-accent hover:underline"
               >
-                {dict.schoolDetail.viewOnMap}
+                {dict.schoolDetail.viewOnMap} ↗
               </a>
             </li>
             {school.website && (
@@ -129,9 +154,9 @@ export default async function SchoolDetailPage({
                   href={school.website}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:underline"
+                  className="font-semibold text-accent hover:underline"
                 >
-                  {dict.schoolDetail.officialWebsite}
+                  {dict.schoolDetail.officialWebsite} ↗
                 </a>
               </li>
             )}
@@ -141,9 +166,9 @@ export default async function SchoolDetailPage({
                   href={school.facebook}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:underline"
+                  className="font-semibold text-accent hover:underline"
                 >
-                  {dict.schoolDetail.facebookPage}
+                  {dict.schoolDetail.facebookPage} ↗
                 </a>
               </li>
             )}
@@ -151,22 +176,22 @@ export default async function SchoolDetailPage({
         </section>
 
         {(school.classes.from || school.classes.to) && (
-          <section>
-            <h2 className="text-sm font-semibold text-black/60 dark:text-white/60">
+          <section className="rounded-2xl border border-border-soft bg-surface p-5">
+            <h2 className="text-xs font-bold tracking-wider text-brand uppercase">
               {dict.schoolDetail.classes}
             </h2>
-            <p className="mt-2 text-sm">
+            <p className="mt-3 text-base font-semibold text-foreground/85">
               {school.classes.from ?? "?"} – {school.classes.to ?? "?"}
             </p>
           </section>
         )}
 
         {school.facilities.length > 0 && (
-          <section>
-            <h2 className="text-sm font-semibold text-black/60 dark:text-white/60">
+          <section className="rounded-2xl border border-border-soft bg-surface p-5">
+            <h2 className="text-xs font-bold tracking-wider text-brand uppercase">
               {dict.schoolDetail.facilities}
             </h2>
-            <div className="mt-2 flex flex-wrap gap-1.5">
+            <div className="mt-3 flex flex-wrap gap-1.5">
               {school.facilities.map((f) => (
                 <Badge key={f}>{f}</Badge>
               ))}
@@ -183,31 +208,44 @@ export default async function SchoolDetailPage({
           admissionText.admission_fee ||
           admissionText.tuition_fee ||
           admissionText.other_fees) && (
-          <section className="mt-8 rounded-lg border border-black/10 p-5 dark:border-white/10">
-            <h2 className="text-sm font-semibold text-black/60 dark:text-white/60">
+          <section className="mt-8 rounded-2xl border-2 border-brand/25 bg-brand/5 p-6 dark:bg-brand/10">
+            <h2 className="flex items-center gap-2 text-lg font-extrabold text-foreground">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                className="h-5 w-5 text-brand"
+                aria-hidden="true"
+              >
+                <path d="M22 10v6M2 10l10-5 10 5-10 5-10-5Z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
               {dict.schoolDetail.admission}
             </h2>
-            <dl className="mt-3 space-y-3 text-sm">
+            <dl className="mt-4 space-y-4 text-sm">
               {admissionText.process && (
                 <div>
-                  <dt className="font-medium">{dict.schoolDetail.howToApply}</dt>
-                  <dd className="mt-0.5 text-black/70 dark:text-white/70">
+                  <dt className="font-bold text-foreground">{dict.schoolDetail.howToApply}</dt>
+                  <dd className="mt-1 leading-relaxed text-foreground/75">
                     {admissionText.process}
                   </dd>
                 </div>
               )}
               {admissionText.start_month && (
                 <div>
-                  <dt className="font-medium">{dict.schoolDetail.admissionSeason}</dt>
-                  <dd className="mt-0.5 text-black/70 dark:text-white/70">
+                  <dt className="font-bold text-foreground">{dict.schoolDetail.admissionSeason}</dt>
+                  <dd className="mt-1 leading-relaxed text-foreground/75">
                     {admissionText.start_month}
                   </dd>
                 </div>
               )}
               {admissionText.age_or_class_requirement && (
                 <div>
-                  <dt className="font-medium">{dict.schoolDetail.ageClassRequirement}</dt>
-                  <dd className="mt-0.5 text-black/70 dark:text-white/70">
+                  <dt className="font-bold text-foreground">
+                    {dict.schoolDetail.ageClassRequirement}
+                  </dt>
+                  <dd className="mt-1 leading-relaxed text-foreground/75">
                     {admissionText.age_or_class_requirement}
                   </dd>
                 </div>
@@ -216,21 +254,30 @@ export default async function SchoolDetailPage({
                 admissionText.tuition_fee ||
                 admissionText.other_fees) && (
                 <div>
-                  <dt className="font-medium">{dict.schoolDetail.fees}</dt>
-                  <dd className="mt-0.5 space-y-0.5 text-black/70 dark:text-white/70">
+                  <dt className="font-bold text-foreground">{dict.schoolDetail.fees}</dt>
+                  <dd className="mt-1 space-y-1 leading-relaxed text-foreground/75">
                     {admissionText.admission_fee && (
                       <p>
-                        {dict.schoolDetail.admissionFee}: {admissionText.admission_fee}
+                        <span className="font-semibold text-gold">
+                          {dict.schoolDetail.admissionFee}:
+                        </span>{" "}
+                        {admissionText.admission_fee}
                       </p>
                     )}
                     {admissionText.tuition_fee && (
                       <p>
-                        {dict.schoolDetail.tuitionFee}: {admissionText.tuition_fee}
+                        <span className="font-semibold text-gold">
+                          {dict.schoolDetail.tuitionFee}:
+                        </span>{" "}
+                        {admissionText.tuition_fee}
                       </p>
                     )}
                     {admissionText.other_fees && (
                       <p>
-                        {dict.schoolDetail.otherFees}: {admissionText.other_fees}
+                        <span className="font-semibold text-gold">
+                          {dict.schoolDetail.otherFees}:
+                        </span>{" "}
+                        {admissionText.other_fees}
                       </p>
                     )}
                   </dd>
@@ -238,22 +285,24 @@ export default async function SchoolDetailPage({
               )}
             </dl>
             {school.admission.source.length > 0 && (
-              <p className="mt-3 text-xs text-black/40 dark:text-white/40">
+              <p className="mt-4 text-xs text-foreground/45">
                 {dict.schoolDetail.admissionSource}: {school.admission.source.join(", ")}
               </p>
             )}
           </section>
         )}
 
-      <div className="mt-10 border-t border-black/10 pt-4 text-xs text-black/40 dark:border-white/10 dark:text-white/40">
-        <p>
-          {dict.schoolDetail.verified} {school.verified_date}. {dict.schoolDetail.sources}:
-        </p>
-        <ul className="mt-1 list-inside list-disc">
-          {school.source.map((s) => (
-            <li key={s}>{s}</li>
-          ))}
-        </ul>
+      <div className="mt-10">
+        <Callout tone="info" title={`${dict.schoolDetail.verified} ${school.verified_date}`}>
+          <p className="mb-1">{dict.schoolDetail.sources}:</p>
+          <ul className="list-inside list-disc space-y-0.5">
+            {school.source.map((s) => (
+              <li key={s} className="break-all">
+                {s}
+              </li>
+            ))}
+          </ul>
+        </Callout>
       </div>
     </main>
   );

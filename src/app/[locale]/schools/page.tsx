@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import { getAreas, getCurriculums, getMediums, getSchools } from "@/lib/data";
 import { SchoolsExplorer } from "@/components/SchoolsExplorer";
+import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { getDictionary, isLocale, type Locale } from "@/lib/i18n";
 import { notFound } from "next/navigation";
 
@@ -26,11 +27,14 @@ export default async function SchoolsPage({
   const curriculums = getCurriculums();
 
   return (
-    <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-12">
-      <h1 className="text-2xl font-semibold tracking-tight">{dict.schoolsPage.title}</h1>
-      <p className="mt-1 text-sm text-black/60 dark:text-white/60">{dict.schoolsPage.subtitle}</p>
+    <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
+      <Breadcrumbs items={[{ label: dict.home_label, href: `/${locale}` }, { label: dict.schoolsPage.title }]} />
+      <h1 className="mt-4 text-3xl font-black tracking-tight text-foreground sm:text-4xl dark:neon-text">
+        {dict.schoolsPage.title}
+      </h1>
+      <p className="mt-2 text-base text-foreground/60">{dict.schoolsPage.subtitle}</p>
 
-      <div className="mt-6">
+      <div className="mt-8">
         <Suspense fallback={null}>
           <SchoolsExplorer
             schools={schools}
