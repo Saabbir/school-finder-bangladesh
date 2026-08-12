@@ -1,19 +1,24 @@
 import Link from "next/link";
+import { getDictionary, locales, type Locale } from "@/lib/i18n";
+import { LanguageSwitcher } from "./LanguageSwitcher";
 
-export function Header() {
+export function Header({ locale }: { locale: Locale }) {
+  const dict = getDictionary(locale);
+
   return (
     <header className="border-b border-black/10 dark:border-white/10">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
-        <Link href="/" className="text-lg font-semibold tracking-tight">
-          School Finder Bangladesh
+        <Link href={`/${locale}`} className="text-lg font-semibold tracking-tight">
+          {dict.siteName}
         </Link>
         <nav className="flex items-center gap-6 text-sm">
-          <Link href="/schools" className="hover:underline">
-            Browse Schools
+          <Link href={`/${locale}/schools`} className="hover:underline">
+            {dict.nav.schools}
           </Link>
-          <Link href="/guides" className="hover:underline">
-            Guides
+          <Link href={`/${locale}/guides`} className="hover:underline">
+            {dict.nav.guides}
           </Link>
+          <LanguageSwitcher locale={locale} locales={locales} />
         </nav>
       </div>
     </header>

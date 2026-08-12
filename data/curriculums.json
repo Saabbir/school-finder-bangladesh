@@ -1,7 +1,7 @@
 [
-  { "id": "cambridge", "name": "Cambridge (IGCSE / A-Level)" },
-  { "id": "edexcel", "name": "Edexcel" },
-  { "id": "national", "name": "National Curriculum (Bangla)" },
-  { "id": "ib", "name": "International Baccalaureate" },
-  { "id": "dakhil", "name": "Dakhil (Madrasah)" }
+  { "id": "cambridge", "name": "Cambridge (IGCSE / A-Level)", "name_bn": "ক্যামব্রিজ (আইজিসিএসই / এ-লেভেল)" },
+  { "id": "edexcel", "name": "Edexcel", "name_bn": "এডেক্সেল" },
+  { "id": "national", "name": "National Curriculum (Bangla)", "name_bn": "জাতীয় শিক্ষাক্রম (বাংলা)" },
+  { "id": "ib", "name": "International Baccalaureate", "name_bn": "আন্তর্জাতিক ব্যাকালরিয়েট (আইবি)" },
+  { "id": "dakhil", "name": "Dakhil (Madrasah)", "name_bn": "দাখিল (মাদরাসা)" }
 ]

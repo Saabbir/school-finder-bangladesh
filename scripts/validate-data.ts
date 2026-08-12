@@ -27,6 +27,13 @@ for (const school of schools) {
 
   if (!school.id) errors.push(`${label}: missing id`);
   if (!school.name) errors.push(`${label}: missing name`);
+  if (!school.name_bn) errors.push(`${label}: missing name_bn`);
+  if (school.description && !school.description_bn) {
+    errors.push(`${label}: has description but missing description_bn`);
+  }
+  if ((school.admission === null) !== (school.admission_bn === null)) {
+    errors.push(`${label}: admission and admission_bn presence mismatch`);
+  }
   if (!school.slug) errors.push(`${label}: missing slug`);
   if (school.slug && slugs.has(school.slug)) errors.push(`${label}: duplicate slug "${school.slug}"`);
   if (school.slug) slugs.add(school.slug);
