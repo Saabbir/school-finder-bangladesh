@@ -24,5 +24,6 @@
   { "id": "khilkhet", "name": "Khilkhet", "name_bn": "খিলক্ষেত", "slug": "khilkhet" },
   { "id": "dhaka-university", "name": "Dhaka University Area", "name_bn": "ঢাকা বিশ্ববিদ্যালয় এলাকা", "slug": "dhaka-university" },
   { "id": "tejgaon", "name": "Tejgaon", "name_bn": "তেজগাঁও", "slug": "tejgaon" },
-  { "id": "moghbazar", "name": "Moghbazar", "name_bn": "মগবাজার", "slug": "moghbazar" }
+  { "id": "moghbazar", "name": "Moghbazar", "name_bn": "মগবাজার", "slug": "moghbazar" },
+  { "id": "agargaon", "name": "Agargaon", "name_bn": "আগারগাঁও", "slug": "agargaon" }
 ]

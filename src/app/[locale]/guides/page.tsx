@@ -44,6 +44,28 @@ const BACKGROUND_GUIDES_BN = [
   },
 ];
 
+const PRE_PRIMARY_TABLE_EN = [
+  { stage: "Play Group", age: "~3 years", track: "Private English-medium schools" },
+  { stage: "Nursery", age: "~4 years", track: "Private English-medium schools" },
+  { stage: "KG (KG-1 / KG-2)", age: "~5–6 years", track: "Private English-medium schools" },
+  {
+    stage: "Prak-Prathomik (প্রাক-প্রাথমিক / pre-primary)",
+    age: "5+ years, one year before Class 1",
+    track: "Government & NCTB-curriculum (Bangla Medium / English Version) schools",
+  },
+];
+
+const PRE_PRIMARY_TABLE_BN = [
+  { stage: "প্লে গ্রুপ", age: "আনুমানিক ৩ বছর", track: "বেসরকারি ইংরেজি মাধ্যম স্কুল" },
+  { stage: "নার্সারি", age: "আনুমানিক ৪ বছর", track: "বেসরকারি ইংরেজি মাধ্যম স্কুল" },
+  { stage: "কেজি (কেজি-১ / কেজি-২)", age: "আনুমানিক ৫–৬ বছর", track: "বেসরকারি ইংরেজি মাধ্যম স্কুল" },
+  {
+    stage: "প্রাক-প্রাথমিক (Prak-Prathomik)",
+    age: "৫+ বছর, প্রথম শ্রেণির আগে এক বছর",
+    track: "সরকারি ও এনসিটিবি পাঠ্যক্রমের (বাংলা মাধ্যম / ইংরেজি ভার্সন) স্কুল",
+  },
+];
+
 const AGE_TABLE_EN = [
   { grade: "Class 1", age: "6+ years by 1 January of the admission year" },
   { grade: "Class 2", age: "7+ years by 1 January of the admission year" },
@@ -87,6 +109,7 @@ export default async function GuidesPage({ params }: { params: Promise<{ locale:
   const isBn = locale === "bn";
 
   const backgroundGuides = isBn ? BACKGROUND_GUIDES_BN : BACKGROUND_GUIDES_EN;
+  const prePrimaryTable = isBn ? PRE_PRIMARY_TABLE_BN : PRE_PRIMARY_TABLE_EN;
   const ageTable = isBn ? AGE_TABLE_BN : AGE_TABLE_EN;
   const documents = isBn ? DOCUMENTS_BN : DOCUMENTS_EN;
 
@@ -219,6 +242,60 @@ export default async function GuidesPage({ params }: { params: Promise<{ locale:
 
         <section>
           <h2 className="text-xl font-extrabold text-foreground sm:text-2xl">
+            {isBn
+              ? "প্লে গ্রুপ, নার্সারি, কেজি — এবং প্রাক-প্রাথমিক"
+              : "Play Group, Nursery, KG — and Prak-Prathomik (pre-primary)"}
+          </h2>
+          <p className="mt-3 text-base leading-relaxed text-foreground/75">
+            {isBn
+              ? "প্রথম শ্রেণির আগে, বাংলাদেশের স্কুলগুলো তাদের অনুসরণ করা ধারার ওপর ভিত্তি করে দুটি ভিন্ন নামকরণ পদ্ধতি ব্যবহার করে:"
+              : "Before Class 1, schools in Bangladesh use two different naming systems depending on which track they follow:"}
+          </p>
+          <div className="mt-5 overflow-hidden overflow-x-auto rounded-2xl border-2 border-border-soft">
+            <table className="w-full text-left text-base">
+              <thead>
+                <tr className="bg-surface-muted">
+                  <th className="px-4 py-3 font-bold text-foreground">
+                    {isBn ? "স্তর" : "Stage"}
+                  </th>
+                  <th className="px-4 py-3 font-bold text-foreground">
+                    {isBn ? "সাধারণ বয়স" : "Typical age"}
+                  </th>
+                  <th className="px-4 py-3 font-bold text-foreground">
+                    {isBn ? "ব্যবহৃত হয়" : "Used by"}
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                {prePrimaryTable.map((row, i) => (
+                  <tr
+                    key={row.stage}
+                    className={`border-t border-border-soft ${i % 2 === 1 ? "bg-surface-muted/40" : ""}`}
+                  >
+                    <td className="px-4 py-3 font-semibold text-brand">{row.stage}</td>
+                    <td className="px-4 py-3 text-foreground/75">{row.age}</td>
+                    <td className="px-4 py-3 text-foreground/75">{row.track}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-4 text-base leading-relaxed text-foreground/75">
+            {isBn
+              ? "সরকারি/এনসিটিবি জাতীয় শিক্ষাক্রম ব্যবস্থায় (বাংলা মাধ্যম ও ইংরেজি ভার্সন স্কুল), প্রথম শ্রেণির আগের বছরকে বলা হয় প্রাক-প্রাথমিক (প্রাক-প্রাথমিক শিক্ষা) — যা কখনো কখনো শিশু শ্রেণি বা \"বেবি ক্লাস\" নামেও পরিচিত। এটি ৫ বছর বা তার বেশি বয়সী শিশুদের জন্য একটি একক বছরের স্তর, এবং সরকারি প্রাথমিক বিদ্যালয়গুলোতে ব্যাপকভাবে চালু আছে, যদিও এটি সারাদেশে অভিন্নভাবে বাধ্যতামূলক না হওয়ায় প্রাপ্যতা ও ভর্তির ধরন স্কুলভেদে ভিন্ন হতে পারে। বেসরকারি ইংরেজি মাধ্যম স্কুলগুলো এর পরিবর্তে সাধারণত নিজস্ব বহু-বছরের প্লে গ্রুপ → নার্সারি → কেজি ধারা অনুসরণ করে, যা প্রায় ৩ বছর বয়স থেকে শুরু হয়; এটি এনসিটিবি দ্বারা মানসম্মত নয় এবং স্কুলভেদে পরিবর্তিত হয় — সঠিক বয়স ও পরিভাষার জন্য সবসময় নির্দিষ্ট স্কুলের সাথে যোগাযোগ করে নিশ্চিত হয়ে নিন।"
+              : "In the government/NCTB National Curriculum system (Bangla Medium and English Version schools), the year before Class 1 is called Prak-Prathomik (প্রাক-প্রাথমিক, \"pre-primary\") — sometimes also called Shishu Shreni or \"baby class.\" It's a single year for children aged 5 and above, and is widely offered in government primary schools, though since it isn't uniformly compulsory nationwide, availability and enrollment can vary. Private English-medium schools instead typically run their own multi-year Play Group → Nursery → KG progression starting around age 3, which isn't standardized by NCTB and varies school to school — always confirm exact ages and terminology with the specific school."}
+          </p>
+          <div className="mt-4">
+            <Callout tone="info">
+              {isBn
+                ? "একই প্রাক-প্রাথমিক স্তরকে স্কুলভেদে কখনো \"বেবি ক্লাস,\" \"শিশু শ্রেণি,\" \"জুনিয়র I,\" বা \"প্রাক-প্রাথমিক\" বলা হতে পারে — প্রতিটি স্কুলের নিজস্ব শ্রেণি তালিকা তাদের বিস্তারিত পাতায় দেখে নিন।"
+                : "The same pre-primary stage may be called \"baby class,\" \"Shishu Shreni,\" \"Junior I,\" or \"Prak-Prathomik\" depending on the school — check each school's own class list on its detail page in this directory."}
+            </Callout>
+          </div>
+        </section>
+
+        <section>
+          <h2 className="text-xl font-extrabold text-foreground sm:text-2xl">
             {isBn ? "বয়স ও শ্রেণি: আপনার সন্তানের জন্য কোনটি উপযুক্ত?" : "Age and class: what fits your child?"}
           </h2>
           <p className="mt-2 text-base leading-relaxed text-foreground/75">
@@ -253,8 +330,8 @@ export default async function GuidesPage({ params }: { params: Promise<{ locale:
           </div>
           <p className="mt-3 text-base leading-relaxed text-foreground/75">
             {isBn
-              ? "এই টেবিলটি কেন্দ্রীয় লটারি সিস্টেমে ব্যবহৃত সরকারি ভর্তি নীতি প্রতিফলিত করে, এবং প্রায় প্রতি বছর সার্কুলারের মাধ্যমে সংশোধিত হয় — গত বছরের সীমার উপর নির্ভর না করে সবসময় বর্তমান বছরের সরকারি নোটিশ যাচাই করুন। প্রি-প্রাইমারি স্তরের (প্লে গ্রুপ, নার্সারি, কেজি/রিসেপশন) জন্য কোনো একক নির্দিষ্ট জাতীয় নিয়ম নেই — বেসরকারি স্কুলগুলো নিজস্ব সর্বনিম্ন বয়স নির্ধারণ করে, সাধারণত ৩ থেকে ৫ বছরের মধ্যে কোথাও, তাই প্রতিটি স্কুলের সাথে সরাসরি নিশ্চিত করুন (এই ডিরেক্টরিতে অনেক স্কুল তাদের বিস্তারিত পাতায় শ্রেণির পরিসর তালিকাভুক্ত করেছে)।"
-              : "This table reflects the government admission policy used for the centralized lottery system, and is revised by circular most years — always check the current year&rsquo;s official notice rather than relying on last year&rsquo;s cutoff. For pre-primary levels (Play Group, Nursery, KG/Reception), there is no single fixed national rule — private schools set their own minimum ages, commonly somewhere in the 3-to-5-year range, so confirm directly with each school (many list their class range on their detail page in this directory)."}
+              ? "এই টেবিলটি কেন্দ্রীয় লটারি সিস্টেমে ব্যবহৃত সরকারি ভর্তি নীতি প্রতিফলিত করে, এবং প্রায় প্রতি বছর সার্কুলারের মাধ্যমে সংশোধিত হয় — গত বছরের সীমার উপর নির্ভর না করে সবসময় বর্তমান বছরের সরকারি নোটিশ যাচাই করুন। প্রাক-প্রাথমিক ও এর আগের স্তরগুলোর জন্য উপরের সারণি দেখুন।"
+              : "This table reflects the government admission policy used for the centralized lottery system, and is revised by circular most years — always check the current year&rsquo;s official notice rather than relying on last year&rsquo;s cutoff. For Prak-Prathomik and earlier stages, see the table above."}
           </p>
         </section>
 
