@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getDictionary, isLocale, locales, type Locale } from "@/lib/i18n";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
@@ -158,9 +159,9 @@ export default async function GuidesPage({ params }: { params: Promise<{ locale:
             <ol className="mt-5 list-decimal space-y-3 pl-5 text-base leading-relaxed text-foreground/75 marker:font-bold marker:text-brand">
               <li>
                 <strong className="text-foreground">স্কুল বাছাই করুন</strong> এলাকা, মাধ্যম ও পাঠ্যক্রম অনুযায়ী{" "}
-                <a href={`/${locale}/schools`} className="underline">
+                <Link href={`/${locale}/schools`} className="underline">
                   ব্রাউজ পাতা
-                </a>{" "}
+                </Link>{" "}
                 ব্যবহার করে — প্রতিটি স্কুলের বিস্তারিত পাতায় তার নিজস্ব ভর্তি বিভাগ (প্রক্রিয়া, ফি এবং সময়, যেখানে প্রকাশিত আছে) দেখুন।
               </li>
               <li>
@@ -188,9 +189,9 @@ export default async function GuidesPage({ params }: { params: Promise<{ locale:
             <ol className="mt-3 list-decimal space-y-3 pl-5 text-base leading-relaxed text-foreground/75 marker:font-bold marker:text-brand">
               <li>
                 <strong>Shortlist schools</strong> by area, medium, and curriculum using the{" "}
-                <a href={`/${locale}/schools`} className="underline">
+                <Link href={`/${locale}/schools`} className="underline">
                   browse page
-                </a>{" "}
+                </Link>{" "}
                 — check each school&rsquo;s detail page for its own Admission section (process,
                 fees, and timing, where published).
               </li>
